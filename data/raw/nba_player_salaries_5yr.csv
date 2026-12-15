@@ -1,0 +1,2468 @@
+SEASON,PLAYER_NAME,POSITION,TEAM,SALARY
+2021-22,Stephen Curry,G,Golden State Warriors,45780966
+2021-22,James Harden,G,Philadelphia 76ers,44310840
+2021-22,John Wall,PG,Houston Rockets,44310840
+2021-22,Russell Westbrook,G,Los Angeles Lakers,44211146
+2021-22,Kevin Durant,F,Brooklyn Nets,42018900
+2021-22,LeBron James,F,Los Angeles Lakers,41180544
+2021-22,Giannis Antetokounmpo,F,Milwaukee Bucks,39344970
+2021-22,Damian Lillard,G,Portland Trail Blazers,39344900
+2021-22,Kawhi Leonard,F,Toronto Raptors,39344900
+2021-22,Paul George,F,LA Clippers,39344900
+2021-22,Klay Thompson,G,Golden State Warriors,37980720
+2021-22,Jimmy Butler III,F,Miami Heat,36016200
+2021-22,Tobias Harris,F,Philadelphia 76ers,35995950
+2021-22,Khris Middleton,F,Milwaukee Bucks,35500000
+2021-22,Anthony Davis,F,Los Angeles Lakers,35361360
+2021-22,Rudy Gobert,C,Utah Jazz,35344828
+2021-22,Kyrie Irving,G,Brooklyn Nets,35328700
+2021-22,Bradley Beal,G,Washington Wizards,33724200
+2021-22,Ben Simmons,G,Sacramento Kings,33003936
+2021-22,Pascal Siakam,F,Toronto Raptors,33003936
+2021-22,Jrue Holiday,G,Milwaukee Bucks,32413333
+2021-22,Devin Booker,G,Phoenix Suns,31650600
+2021-22,Karl-Anthony Towns,C,Minnesota Timberwolves,31650600
+2021-22,Kristaps Porzingis,C,Washington Wizards,31650600
+2021-22,Joel Embiid,C,Philadelphia 76ers,31579390
+2021-22,Andrew Wiggins,F,Golden State Warriors,31579390
+2021-22,Nikola Jokic,C,Denver Nuggets,31579390
+2021-22,Kevin Love,F,Cleveland Cavaliers,31258256
+2021-22,CJ McCollum,G,New Orleans Pelicans,30864198
+2021-22,D'Angelo Russell,G,Minnesota Timberwolves,30013500
+2021-22,Chris Paul,G,Phoenix Suns,30000000
+2021-22,Gordon Hayward,SF,Charlotte Hornets,29925000
+2021-22,Jamal Murray,G,Denver Nuggets,29467800
+2021-22,Brandon Ingram,F,New Orleans Pelicans,29467800
+2021-22,De'Aaron Fox,G,Sacramento Kings,28103550
+2021-22,Bam Adebayo,C,Miami Heat,28103500
+2021-22,Donovan Mitchell,G,Utah Jazz,28103500
+2021-22,Jayson Tatum,F,Boston Celtics,28103500
+2021-22,Al Horford,C,Boston Celtics,27000000
+2021-22,Kyle Lowry,G,Miami Heat,26894128
+2021-22,Jaylen Brown,G,Boston Celtics,26758928
+2021-22,DeMar DeRozan,G,Chicago Bulls,26000000
+2021-22,Draymond Green,F,Golden State Warriors,24026712
+2021-22,Nikola Vucevic,C,Chicago Bulls,24000000
+2021-22,John Collins,F,Atlanta Hawks,23000000
+2021-22,Buddy Hield,G,Indiana Pacers,22768890
+2021-22,Julius Randle,F,New York Knicks,21780000
+2021-22,Malcolm Brogdon,G,Indiana Pacers,21700000
+2021-22,Tim Hardaway Jr.,G,Dallas Mavericks,21308816
+2021-22,Mike Conley,G,Utah Jazz,21000000
+2021-22,Gary Harris,G,Orlando Magic,20482143
+2021-22,Danilo Gallinari,PF,Atlanta Hawks,20475000
+2021-22,Harrison Barnes,F,Sacramento Kings,20284091
+2021-22,Jerami Grant,F,Detroit Pistons,20002500
+2021-22,Jarrett Allen,C,Cleveland Cavaliers,20000000
+2021-22,Domantas Sabonis,F,Sacramento Kings,19800000
+2021-22,Fred VanVleet,G,Toronto Raptors,19675926
+2021-22,Zach LaVine,G,Chicago Bulls,19500000
+2021-22,Bojan Bogdanovic,SF,Utah Jazz,18700000
+2021-22,Lonzo Ball,G,Chicago Bulls,18604651
+2021-22,Clint Capela,C,Atlanta Hawks,18603448
+2021-22,Eric Gordon,G,Houston Rockets,18218818
+2021-22,Eric Bledsoe,SG,LA Clippers,18125000
+2021-22,Myles Turner,C,Indiana Pacers,18000000
+2021-22,Bogdan Bogdanovic,G,Atlanta Hawks,18000000
+2021-22,Terry Rozier,G,Charlotte Hornets,17905263
+2021-22,Ricky Rubio,PG,Cleveland Cavaliers,17800000
+2021-22,Caris LeVert,G,Cleveland Cavaliers,17500000
+2021-22,Jonathan Isaac,F,Orlando Magic,17400000
+2021-22,Joe Harris,SF,Brooklyn Nets,17357143
+2021-22,Spencer Dinwiddie,PG,Dallas Mavericks,17142857
+2021-22,Steven Adams,C,Memphis Grizzlies,17073171
+2021-22,Evan Fournier,SG,New York Knicks,17000000
+2021-22,Markelle Fultz,G,Orlando Magic,16500000
+2021-22,Aaron Gordon,F,Denver Nuggets,16409091
+2021-22,OG Anunoby,F,Toronto Raptors,16071429
+2021-22,Davis Bertans,SF,Dallas Mavericks,16000000
+2021-22,Gary Trent Jr.,G,Toronto Raptors,16000000
+2021-22,Lauri Markkanen,F,Cleveland Cavaliers,15690909
+2021-22,Duncan Robinson,F,Miami Heat,15650000
+2021-22,Marcus Morris Sr.,F,LA Clippers,15627907
+2021-22,Will Barton,G,Denver Nuggets,15625000
+2021-22,Norman Powell,G,LA Clippers,15517241
+2021-22,Dejounte Murray,G,San Antonio Spurs,15428880
+2021-22,Derrick White,G,Boston Celtics,15178571
+2021-22,Malik Beasley,SG,Minnesota Timberwolves,14491964
+2021-22,Marcus Smart,G,Boston Celtics,14339285
+2021-22,Patrick Beverley,PG,Minnesota Timberwolves,14320988
+2021-22,Thaddeus Young,F,Toronto Raptors,14190000
+2021-22,Jonas Valanciunas,C,New Orleans Pelicans,14000000
+2021-22,Doug McDermott,F,San Antonio Spurs,13750000
+2021-22,Christian Wood,F,Houston Rockets,13666667
+2021-22,Derrick Rose,PG,New York Knicks,13445120
+2021-22,Luke Kennard,G,LA Clippers,13347727
+2021-22,Brook Lopez,C,Milwaukee Bucks,13302325
+2021-22,Kentavious Caldwell-Pope,G,Washington Wizards,13038862
+2021-22,Joe Ingles,F,Utah Jazz,13036364
+2021-22,Kyle Kuzma,F,Washington Wizards,13000000
+2021-22,Taurean Prince,F,Minnesota Timberwolves,13000000
+2021-22,Robert Covington,PF,LA Clippers,12975471
+2021-22,T.J. Warren,SF,New York Knicks,12690000
+2021-22,Deandre Ayton,C,Phoenix Suns,12632950
+2021-22,Terrence Ross,G,Orlando Magic,12500000
+2021-22,Jordan Clarkson,G,Utah Jazz,12420000
+2021-22,Dillon Brooks,F,Memphis Grizzlies,12200000
+2021-22,Kelly Olynyk,F,Detroit Pistons,12195122
+2021-22,Jusuf Nurkic,C,Portland Trail Blazers,12000000
+2021-22,Kelly Oubre Jr.,G,Charlotte Hornets,12000000
+2021-22,Josh Hart,G,Portland Trail Blazers,12000000
+2021-22,Josh Richardson,SG,San Antonio Spurs,11615328
+2021-22,Marvin Bagley III,F,Detroit Pistons,11312114
+2021-22,Dwight Powell,F,Dallas Mavericks,11080125
+2021-22,Devonte' Graham,PG,New Orleans Pelicans,11000000
+2021-22,Zion Williamson,F,New Orleans Pelicans,10733400
+2021-22,Larry Nance Jr.,F,New Orleans Pelicans,10690909
+2021-22,Jeremy Lamb,SG,Sacramento Kings,10500000
+2021-22,Richaun Holmes,F,Sacramento Kings,10384500
+2021-22,Reggie Jackson,PG,LA Clippers,10384500
+2021-22,Anthony Edwards,G,Minnesota Timberwolves,10245480
+2021-22,Luka Doncic,G,Dallas Mavericks,10174391
+2021-22,Cade Cunningham,G,Detroit Pistons,10050120
+2021-22,Tomas Satoransky,SG,Washington Wizards,10000000
+2021-22,Danny Green,F,Philadelphia 76ers,10000000
+2021-22,Kyle Anderson,F,Memphis Grizzlies,9937150
+2021-22,Montrezl Harrell,C,Charlotte Hornets,9720900
+2021-22,Jae Crowder,PF,Phoenix Suns,9720900
+2021-22,Serge Ibaka,F,Milwaukee Bucks,9720900
+2021-22,Derrick Jones Jr.,F,Chicago Bulls,9720900
+2021-22,Derrick Favors,F,Oklahoma City Thunder,9720900
+2021-22,Ja Morant,G,Memphis Grizzlies,9603360
+2021-22,Alec Burks,SG,New York Knicks,9536000
+2021-22,Reggie Bullock Jr.,SF,Dallas Mavericks,9536000
+2021-22,Talen Horton-Tucker,SF,Los Angeles Lakers,9500000
+2021-22,Mason Plumlee,C,Charlotte Hornets,9248333
+2021-22,Jaren Jackson Jr.,F,Memphis Grizzlies,9180560
+2021-22,James Wiseman,C,New York Knicks,9166800
+2021-22,Jalen Green,G,Houston Rockets,8992200
+2021-22,Maxi Kleber,F,Dallas Mavericks,8975000
+2021-22,De'Anthony Melton,G,Memphis Grizzlies,8805976
+2021-22,Royce O'Neale,F,Utah Jazz,8800000
+2021-22,Jakob Poeltl,C,San Antonio Spurs,8750000
+2021-22,Kemba Walker,PG,New York Knicks,8729020
+2021-22,Thomas Bryant,C,Washington Wizards,8666667
+2021-22,Alex Caruso,G,Chicago Bulls,8650651
+2021-22,RJ Barrett,F,New York Knicks,8623920
+2021-22,Delon Wright,G,Atlanta Hawks,8526316
+2021-22,Dario Saric,F,Detroit Pistons,8510000
+2021-22,Monte Morris,PG,Denver Nuggets,8449074
+2021-22,Tyus Jones,G,Memphis Grizzlies,8376286
+2021-22,Trae Young,G,Atlanta Hawks,8326471
+2021-22,Daniel Theis,C,Boston Celtics,8280351
+2021-22,LaMelo Ball,G,Charlotte Hornets,8231760
+2021-22,Seth Curry,G,Brooklyn Nets,8207518
+2021-22,JaMychal Green,F,Denver Nuggets,8200000
+2021-22,Cedi Osman,SF,Cleveland Cavaliers,8133334
+2021-22,Evan Mobley,C,Cleveland Cavaliers,8075160
+2021-22,Nerlens Noel,C,New York Knicks,8000000
+2021-22,De'Andre Hunter,F,Atlanta Hawks,7775400
+2021-22,Mo Bamba,C,Orlando Magic,7568743
+2021-22,Ivica Zubac,C,LA Clippers,7518518
+2021-22,T.J. McConnell,G,Indiana Pacers,7500000
+2021-22,Patrick Williams,F,Chicago Bulls,7422000
+2021-22,Aron Baynes,C,Toronto Raptors,7350000
+2021-22,Scottie Barnes,F,Toronto Raptors,7280520
+2021-22,Darius Garland,G,Cleveland Cavaliers,7040880
+2021-22,Chris Boucher,F,Toronto Raptors,7020000
+2021-22,Zach Collins,F,San Antonio Spurs,7000000
+2021-22,P.J. Tucker,PF,Miami Heat,7000000
+2021-22,Wendell Carter Jr.,C,Orlando Magic,6920027
+2021-22,Juancho Hernangomez,PF,Utah Jazz,6907815
+2021-22,Isaac Okoro,F,Cleveland Cavaliers,6720720
+2021-22,Jalen Suggs,G,Orlando Magic,6593040
+2021-22,Cameron Payne,PG,Phoenix Suns,6500000
+2021-22,Collin Sexton,G,Cleveland Cavaliers,6439671
+2021-22,Jarrett Culver,G,Memphis Grizzlies,6395160
+2021-22,Khem Birch,C,Toronto Raptors,6350000
+2021-22,Onyeka Okongwu,F,Atlanta Hawks,6104280
+2021-22,Justin Holiday,F,Sacramento Kings,6006420
+2021-22,Josh Giddey,G,Oklahoma City Thunder,5988000
+2021-22,Dennis Schroder,G,Houston Rockets,5890000
+2021-22,Patty Mills,PG,Brooklyn Nets,5890000
+2021-22,Rudy Gay,SF,Utah Jazz,5890000
+2021-22,Kevin Knox II,F,Atlanta Hawks,5845979
+2021-22,Coby White,G,Chicago Bulls,5837760
+2021-22,Killian Hayes,G,Detroit Pistons,5572680
+2021-22,Mikal Bridges,G,Phoenix Suns,5557725
+2021-22,Shai Gilgeous-Alexander,G,Oklahoma City Thunder,5495532
+2021-22,Jonathan Kuminga,F,Golden State Warriors,5466360
+2021-22,Miles Bridges,F,Charlotte Hornets,5421493
+2021-22,Jaxson Hayes,C,New Orleans Pelicans,5348280
+2021-22,Pat Connaughton,G,Milwaukee Bucks,5333334
+2021-22,Michael Porter Jr.,F,Denver Nuggets,5258735
+2021-22,Hamidou Diallo,G,Detroit Pistons,5200000
+2021-22,Kevon Looney,F,Golden State Warriors,5178572
+2021-22,Troy Brown Jr.,F,Chicago Bulls,5170564
+2021-22,Obi Toppin,F,New York Knicks,5105160
+2021-22,Franz Wagner,F,Orlando Magic,5007840
+2021-22,Josh Jackson,SG,Sacramento Kings,5005350
+2021-22,Kris Dunn,G,Portland Trail Blazers,5005350
+2021-22,Kendrick Nunn,G,Washington Wizards,5000000
+2021-22,JaVale McGee,C,Phoenix Suns,5000000
+2021-22,Robin Lopez,C,Orlando Magic,5000000
+2021-22,Dante Exum,G,Washington Wizards,5000000
+2021-22,Lou Williams,SG,Atlanta Hawks,5000000
+2021-22,Rui Hachimura,F,Washington Wizards,4916160
+2021-22,Garrett Temple,G,New Orleans Pelicans,4910000
+2021-22,Cory Joseph,PG,Detroit Pistons,4910000
+2021-22,Taj Gibson,F,New York Knicks,4910000
+2021-22,Torrey Craig,SF,Phoenix Suns,4878049
+2021-22,Bruce Brown,G,Brooklyn Nets,4736102
+2021-22,Deni Avdija,F,Washington Wizards,4692840
+2021-22,Donte DiVincenzo,G,Sacramento Kings,4675830
+2021-22,Cam Reddish,SF,New York Knicks,4670160
+2021-22,David Nwaba,SF,Houston Rockets,4650000
+2021-22,Furkan Korkmaz,SG,Philadelphia 76ers,4629630
+2021-22,Davion Mitchell,G,Sacramento Kings,4603320
+2021-22,Ish Smith,PG,Washington Wizards,4500000
+2021-22,Bryn Forbes,SG,Denver Nuggets,4500000
+2021-22,Jeff Green,F,Denver Nuggets,4500000
+2021-22,Jalen Smith,F,Indiana Pacers,4458000
+2021-22,Lonnie Walker IV,G,San Antonio Spurs,4447896
+2021-22,Cameron Johnson,F,Phoenix Suns,4437000
+2021-22,Ziaire Williams,F,Memphis Grizzlies,4373040
+2021-22,Bobby Portis,F,Milwaukee Bucks,4347600
+2021-22,Maurice Harkless,SF,Sacramento Kings,4347600
+2021-22,Kevin Huerter,G,Atlanta Hawks,4253357
+2021-22,Devin Vassell,G,San Antonio Spurs,4235160
+2021-22,P.J. Washington,F,Charlotte Hornets,4215120
+2021-22,James Bouknight,SG,Charlotte Hornets,4154400
+2021-22,Willie Cauley-Stein,C,Philadelphia 76ers,4100000
+2021-22,Josh Okogie,G,Minnesota Timberwolves,4087904
+2021-22,Grayson Allen,G,Milwaukee Bucks,4054695
+2021-22,Jarred Vanderbilt,F,Minnesota Timberwolves,4050000
+2021-22,Tyrese Haliburton,G,Indiana Pacers,4023600
+2021-22,Chandler Hutchison,SF,Phoenix Suns,4019459
+2021-22,Tyler Herro,G,Miami Heat,4004280
+2021-22,Gorgui Dieng,C,Atlanta Hawks,4000000
+2021-22,Terence Davis,G,Sacramento Kings,4000000
+2021-22,Dorian Finney-Smith,F,Dallas Mavericks,4000000
+2021-22,George Hill,PG,Milwaukee Bucks,4000000
+2021-22,Aaron Holiday,G,Phoenix Suns,3980551
+2021-22,Joshua Primo,G,San Antonio Spurs,3946800
+2021-22,Jake Layman,F,Minnesota Timberwolves,3940185
+2021-22,Anfernee Simons,G,Portland Trail Blazers,3938818
+2021-22,Justise Winslow,PF,Portland Trail Blazers,3902439
+2021-22,Kira Lewis Jr.,G,New Orleans Pelicans,3822240
+2021-22,Romeo Langford,SG,San Antonio Spurs,3804360
+2021-22,Landry Shamet,G,Phoenix Suns,3768342
+2021-22,Chris Duarte,SG,Indiana Pacers,3749400
+2021-22,Alex Len,C,Sacramento Kings,3732000
+2021-22,Gabriel Deck,SF,Oklahoma City Thunder,3676852
+2021-22,Robert Williams III,C,Boston Celtics,3661976
+2021-22,Aaron Nesmith,G,Boston Celtics,3631200
+2021-22,Sekou Doumbouya,SF,Los Angeles Lakers,3613680
+2021-22,Moses Moody,G,Golden State Warriors,3562200
+2021-22,Boban Marjanovic,C,Dallas Mavericks,3500000
+2021-22,Cole Anthony,G,Orlando Magic,3449400
+2021-22,Corey Kispert,F,Washington Wizards,3383640
+2021-22,Mike Muscala,C,Oklahoma City Thunder,3365385
+2021-22,Michael Carter-Williams,G,Orlando Magic,3300000
+2021-22,Georges Niang,F,Philadelphia 76ers,3300000
+2021-22,Chuma Okeke,F,Orlando Magic,3277080
+2021-22,Isaiah Stewart,C,Detroit Pistons,3277080
+2021-22,Nickeil Alexander-Walker,G,Utah Jazz,3261480
+2021-22,Alperen Sengun,C,Houston Rockets,3214680
+2021-22,Nicolas Batum,F,LA Clippers,3170029
+2021-22,Trey Burke,PG,Dallas Mavericks,3150000
+2021-22,Aleksej Pokusevski,F,Oklahoma City Thunder,3113160
+2021-22,Goga Bitadze,C,Indiana Pacers,3098400
+2021-22,Trey Murphy III,F,New Orleans Pelicans,3053760
+2021-22,Frank Jackson,G,Detroit Pistons,3000000
+2021-22,Sterling Brown,SF,Dallas Mavericks,3000000
+2021-22,Luka Samanic,F,Utah Jazz,2959080
+2021-22,Josh Green,G,Dallas Mavericks,2957520
+2021-22,Tre Mann,G,Oklahoma City Thunder,2901240
+2021-22,Matisse Thybulle,G,Philadelphia 76ers,2840160
+2021-22,Saddiq Bey,F,Detroit Pistons,2824320
+2021-22,Kai Jones,PF,Charlotte Hornets,2770560
+2021-22,Brandon Clarke,F,Memphis Grizzlies,2726880
+2021-22,Precious Achiuwa,F,Toronto Raptors,2711280
+2021-22,Marc Gasol,C,Memphis Grizzlies,2692991
+2021-22,Anthony Tolliver,PF,New Orleans Pelicans,2692991
+2021-22,Jalen Johnson,F,Atlanta Hawks,2659580
+2021-22,Grant Williams,F,Boston Celtics,2617800
+2021-22,Tyrese Maxey,G,Philadelphia 76ers,2602920
+2021-22,Keon Johnson,G,Portland Trail Blazers,2553120
+2021-22,Darius Bazley,F,Oklahoma City Thunder,2513040
+2021-22,Trey Lyles,F,Sacramento Kings,2500000
+2021-22,Zeke Nnaji,F,Denver Nuggets,2498760
+2021-22,Isaiah Jackson,F,Indiana Pacers,2451240
+2021-22,Ty Jerome,G,Oklahoma City Thunder,2412840
+2021-22,Leandro Bolmaro,F,Minnesota Timberwolves,2353320
+2021-22,Usman Garuba,PF,Houston Rockets,2353320
+2021-22,Willy Hernangomez,C,New Orleans Pelicans,2327220
+2021-22,Edmond Sumner,PG,Charlotte Hornets,2320000
+2021-22,Nassir Little,SF,Portland Trail Blazers,2316240
+2021-22,R.J. Hampton,G,Orlando Magic,2303040
+2021-22,Josh Christopher,SG,Houston Rockets,2259240
+2021-22,Dylan Windler,G,Cleveland Cavaliers,2239200
+2021-22,Immanuel Quickley,G,New York Knicks,2210640
+2021-22,John Konchar,G,Memphis Grizzlies,2200000
+2021-22,Quentin Grimes,G,New York Knicks,2168760
+2021-22,Jordan Poole,G,Golden State Warriors,2161440
+2021-22,Bol Bol,C,Denver Nuggets,2161152
+2021-22,Keldon Johnson,F,San Antonio Spurs,2145720
+2021-22,Payton Pritchard,G,Boston Celtics,2137440
+2021-22,Jahlil Okafor,C,Indiana Pacers,2130023
+2021-22,Bones Hyland,G,Denver Nuggets,2096880
+2021-22,Udoka Azubuike,C,Utah Jazz,2075880
+2021-22,Jaden McDaniels,F,Minnesota Timberwolves,2063280
+2021-22,Malachi Flynn,PG,Toronto Raptors,2048040
+2021-22,Cam Thomas,G,Brooklyn Nets,2036280
+2021-22,Desmond Bane,G,Memphis Grizzlies,2033160
+2021-22,Jaden Springer,G,Philadelphia 76ers,2023800
+2021-22,Day'Ron Sharpe,C,Brooklyn Nets,2009040
+2021-22,Kenrich Williams,G,Oklahoma City Thunder,2000000
+2021-22,Theo Maledon,PG,Oklahoma City Thunder,2000000
+2021-22,Abdel Nader,F,Phoenix Suns,2000000
+2021-22,Jordan McLaughlin,G,Minnesota Timberwolves,2000000
+2021-22,Jeremiah Robinson-Earl,F,Oklahoma City Thunder,2000000
+2021-22,Garrison Mathews,G,Houston Rockets,2000000
+2021-22,Santi Aldama,F,Memphis Grizzlies,1994520
+2021-22,Damian Jones,C,Sacramento Kings,1977011
+2021-22,Jontay Porter,C,Toronto Raptors,1950000
+2021-22,Denzel Valentine,G,Utah Jazz,1939350
+2021-22,PJ Dozier,G,Denver Nuggets,1910860
+2021-22,Damion Lee,SG,Golden State Warriors,1910860
+2021-22,Killian Tillie,SF,Memphis Grizzlies,1901625
+2021-22,Shake Milton,SG,Philadelphia 76ers,1846738
+2021-22,Wes Iwundu,F,Atlanta Hawks,1824003
+2021-22,Mitchell Robinson,C,New York Knicks,1802057
+2021-22,Jalen Brunson,G,Dallas Mavericks,1802057
+2021-22,Cody Martin,SF,Charlotte Hornets,1782621
+2021-22,Mychal Mulder,G,Miami Heat,1782621
+2021-22,Jalen McDaniels,F,Charlotte Hornets,1782621
+2021-22,Luguentz Dort,G,Oklahoma City Thunder,1782621
+2021-22,KZ Okpala,SF,Miami Heat,1782621
+2021-22,Miye Oni,SF,Utah Jazz,1782621
+2021-22,Isaiah Roby,PF,Oklahoma City Thunder,1782621
+2021-22,Nic Claxton,C,Brooklyn Nets,1782621
+2021-22,Naz Reid,C,Minnesota Timberwolves,1782621
+2021-22,Eric Paschall,F,Utah Jazz,1782621
+2021-22,Caleb Martin,F,Miami Heat,1782621
+2021-22,Terance Mann,G,LA Clippers,1782621
+2021-22,Yogi Ferrell,PG,LA Clippers,1782621
+2021-22,Kevin Porter Jr.,G,Houston Rockets,1782621
+2021-22,Alen Smailagic,PF,Golden State Warriors,1782621
+2021-22,Jaylen Nowell,G,Minnesota Timberwolves,1782621
+2021-22,Carsen Edwards,PG,Detroit Pistons,1782621
+2021-22,Vlatko Cancar,SF,Denver Nuggets,1782621
+2021-22,Daniel Gafford,F,Washington Wizards,1782621
+2021-22,Dean Wade,F,Cleveland Cavaliers,1782621
+2021-22,Bruno Fernando,F,Houston Rockets,1782621
+2021-22,Yuta Watanabe,SF,Toronto Raptors,1762796
+2021-22,Drew Eubanks,F,Portland Trail Blazers,1762796
+2021-22,Khyri Thomas,SG,Houston Rockets,1762796
+2021-22,Chimezie Metu,PF,Sacramento Kings,1762796
+2021-22,Moritz Wagner,C,Orlando Magic,1729217
+2021-22,Keita Bates-Diop,SF,San Antonio Spurs,1729217
+2021-22,Svi Mykhailiuk,G,Toronto Raptors,1729217
+2021-22,Paul Watson,SG,Oklahoma City Thunder,1701593
+2021-22,Juan Toscano-Anderson,F,Golden State Warriors,1701593
+2021-22,Charlie Brown Jr.,G,Philadelphia 76ers,1701593
+2021-22,Tyler Cook,F,Chicago Bulls,1701593
+2021-22,Kelan Martin,SG,Boston Celtics,1701593
+2021-22,Oshae Brissett,SF,Indiana Pacers,1701593
+2021-22,Mfiondu Kabengele,C,Cleveland Cavaliers,1701593
+2021-22,Herbert Jones,F,New Orleans Pelicans,1700000
+2021-22,Frank Ntilikina,PG,Dallas Mavericks,1669178
+2021-22,Victor Oladipo,SG,Miami Heat,1669178
+2021-22,Isaac Bonga,G,Toronto Raptors,1669178
+2021-22,Sam Dekker,F,Toronto Raptors,1669178
+2021-22,Jarrell Brantley,PF,Utah Jazz,1669178
+2021-22,Otto Porter Jr.,SF,Golden State Warriors,1669178
+2021-22,Hassan Whiteside,C,Utah Jazz,1669178
+2021-22,Malik Monk,G,Los Angeles Lakers,1669178
+2021-22,Kent Bazemore,SF,Los Angeles Lakers,1669178
+2021-22,Ben McLemore,SG,Portland Trail Blazers,1669178
+2021-22,Timothe Luwawu-Cabarrot,SG,Atlanta Hawks,1669178
+2021-22,Dewayne Dedmon,C,Miami Heat,1669178
+2021-22,Paul Millsap,PF,Philadelphia 76ers,1669178
+2021-22,E'Twaun Moore,G,Orlando Magic,1669178
+2021-22,Isaiah Hartenstein,C,LA Clippers,1669178
+2021-22,Solomon Hill,SF,Atlanta Hawks,1669178
+2021-22,LaMarcus Aldridge,C,Brooklyn Nets,1669178
+2021-22,Austin Rivers,SG,Denver Nuggets,1669178
+2021-22,Thanasis Antetokounmpo,F,Milwaukee Bucks,1669178
+2021-22,Udonis Haslem,PF,Miami Heat,1669178
+2021-22,Gabe Vincent,G,Miami Heat,1669178
+2021-22,Avery Bradley,PG,Los Angeles Lakers,1669178
+2021-22,Wayne Ellington,SG,Los Angeles Lakers,1669178
+2021-22,Trevor Ariza,SF,Los Angeles Lakers,1669178
+2021-22,Dwight Howard,C,Los Angeles Lakers,1669178
+2021-22,Carmelo Anthony,PF,Los Angeles Lakers,1669178
+2021-22,Semi Ojeleye,PF,LA Clippers,1669178
+2021-22,Rodney Hood,SG,LA Clippers,1669178
+2021-22,James Johnson,F,Brooklyn Nets,1669178
+2021-22,Frank Kaminsky,F,Phoenix Suns,1669178
+2021-22,Gary Payton II,G,Golden State Warriors,1669178
+2021-22,Rodney McGruder,G,Detroit Pistons,1669178
+2021-22,Nemanja Bjelica,PF,Golden State Warriors,1669178
+2021-22,Andre Iguodala,F,Golden State Warriors,1669178
+2021-22,Tony Bradley,C,Chicago Bulls,1669178
+2021-22,Markieff Morris,PF,Miami Heat,1669178
+2021-22,Max Strus,G,Miami Heat,1669178
+2021-22,Raul Neto,PG,Washington Wizards,1669178
+2021-22,Kevin Pangos,G,Cleveland Cavaliers,1669178
+2021-22,Ed Davis,C,Cleveland Cavaliers,1669178
+2021-22,Rajon Rondo,PG,Cleveland Cavaliers,1669178
+2021-22,Matt Thomas,SG,Chicago Bulls,1669178
+2021-22,Javonte Green,G,Chicago Bulls,1669178
+2021-22,Andre Drummond,C,Brooklyn Nets,1669178
+2021-22,Tony Snell,SF,New Orleans Pelicans,1669178
+2021-22,Jabari Parker,PF,Boston Celtics,1669178
+2021-22,Enes Freedom,C,Boston Celtics,1669178
+2021-22,Blake Griffin,PF,Brooklyn Nets,1669178
+2021-22,Nick Richards,C,Charlotte Hornets,1517981
+2021-22,Tyrell Terry,PG,Memphis Grizzlies,1517981
+2021-22,Lamar Stevens,F,Cleveland Cavaliers,1517981
+2021-22,Jahmi'us Ramsey,PG,Sacramento Kings,1517981
+2021-22,Daniel Oturu,C,Toronto Raptors,1517981
+2021-22,Jordan Nwora,SF,Milwaukee Bucks,1517981
+2021-22,Vernon Carey Jr.,C,Washington Wizards,1517981
+2021-22,Caleb Homesley,SG,Washington Wizards,1517981
+2021-22,Anthony Gill,F,Washington Wizards,1517981
+2021-22,Robert Woodard II,F,Sacramento Kings,1517981
+2021-22,Isaiah Joe,G,Philadelphia 76ers,1517981
+2021-22,Tre Jones,G,San Antonio Spurs,1517981
+2021-22,Elijah Hughes,F,Portland Trail Blazers,1517981
+2021-22,KJ Martin,F,Houston Rockets,1517981
+2021-22,Paul Reed,F,Philadelphia 76ers,1517981
+2021-22,Mamadi Diakite,F,Oklahoma City Thunder,1517981
+2021-22,CJ Elleby,SG,Portland Trail Blazers,1517981
+2021-22,Elijah Bryant,SG,Milwaukee Bucks,1517981
+2021-22,Deividas Sirvydis,F,Detroit Pistons,1517981
+2021-22,Jae'Sean Tate,F,Houston Rockets,1517981
+2021-22,Sam Merrill,G,Memphis Grizzlies,1517981
+2021-22,Naji Marshall,F,New Orleans Pelicans,1517981
+2021-22,Xavier Tillman,F,Memphis Grizzlies,1517981
+2021-22,Isaiah Todd,PF,Washington Wizards,1500000
+2021-22,Omer Yurtseven,C,Miami Heat,1489065
+2021-22,Saben Lee,G,Detroit Pistons,1489065
+2021-22,JT Thor,F,Charlotte Hornets,1250000
+2021-22,Wesley Matthews,SG,Milwaukee Bucks,1237494
+2021-22,Alfonzo McKinnie,F,Chicago Bulls,1090007
+2021-22,Jason Preston,G,LA Clippers,1062303
+2021-22,Isaiah Livers,F,Detroit Pistons,1057260
+2021-22,Tristan Thompson,C,Chicago Bulls,1000000
+2021-22,Marquese Chriss,SF,Dallas Mavericks,958529
+2021-22,Duane Washington Jr.,PG,Indiana Pacers,950000
+2021-22,Jared Butler,G,Utah Jazz,925258
+2021-22,Georgios Kalaitzakis,SF,Oklahoma City Thunder,925258
+2021-22,Charles Bassey,C,Philadelphia 76ers,925258
+2021-22,Dalano Banton,F,Toronto Raptors,925258
+2021-22,Miles McBride,G,New York Knicks,925258
+2021-22,Luka Garza,C,Detroit Pistons,925258
+2021-22,Austin Reaves,G,Los Angeles Lakers,925258
+2021-22,Brandon Boston Jr.,G,LA Clippers,925258
+2021-22,Jock Landale,C,San Antonio Spurs,925258
+2021-22,Greg Brown III,PF,Portland Trail Blazers,925258
+2021-22,Marko Simonovic,C,Chicago Bulls,925258
+2021-22,Ayo Dosunmu,G,Chicago Bulls,925258
+2021-22,Vit Krejci,G,Oklahoma City Thunder,925258
+2021-22,Stanley Johnson,SF,Los Angeles Lakers,888616
+2021-22,Bismack Biyombo,C,Phoenix Suns,863368
+2021-22,Lance Stephenson,G,Indiana Pacers,642729
+2021-22,Daishen Nix,SG,Houston Rockets,612000
+2021-22,Terry Taylor,F,Indiana Pacers,600000
+2021-22,Danuel House Jr.,SF,Utah Jazz,565986
+2021-22,Luke Kornet,C,Boston Celtics,565986
+2021-22,Keifer Sykes,G,Indiana Pacers,558345
+2021-22,Ryan Arcidiacono,G,New York Knicks,546800
+2021-22,DeAndre' Bembry,SG,Milwaukee Bucks,518021
+2021-22,Goran Dragic,PG,Brooklyn Nets,460463
+2021-22,Jevon Carter,G,Milwaukee Bucks,441277
+2021-22,Trendon Watford,F,Portland Trail Blazers,436482
+2021-22,Nik Stauskas,G,Boston Celtics,432536
+2021-22,DeMarcus Cousins,C,Denver Nuggets,431684
+2021-22,D.J. Augustin,G,Los Angeles Lakers,393312
+2021-22,DeAndre Jordan,C,Philadelphia 76ers,374126
+2021-22,Devontae Cacok,PF,San Antonio Spurs,364353
+2021-22,Sam Hauser,F,Boston Celtics,313737
+2021-22,Haywood Highsmith,F,Miami Heat,290967
+2021-22,Malik Fitts,F,Boston Celtics,231062
+2021-22,Joe Wieskamp,SF,San Antonio Spurs,202068
+2021-22,Isaiah Thomas,G,Charlotte Hornets,191860
+2021-22,Amir Coffey,G,LA Clippers,153488
+2021-22,Jose Alvarado,G,New Orleans Pelicans,150000
+2021-22,Armoni Brooks,G,Toronto Raptors,136926
+2021-22,Devin Cannady,G,Orlando Magic,100000
+2021-22,Luca Vildoza,G,Milwaukee Bucks,42789
+2021-22,Rayjon Tucker,G,Milwaukee Bucks,28779
+2021-22,Juwan Morgan,F,Toronto Raptors,19816
+2021-22,Moses Brown,C,Cleveland Cavaliers,19186
+2021-22,Xavier Sneed,F,Utah Jazz,8558
+2021-22,Kessler Edwards,F,Brooklyn Nets,5318
+2021-22,Ish Wainright,F,Phoenix Suns,5318
+2022-23,Stephen Curry,G,Golden State Warriors,48070014
+2022-23,LeBron James,F,Los Angeles Lakers,44474988
+2022-23,Kevin Durant,F,Phoenix Suns,44119845
+2022-23,Bradley Beal,G,Washington Wizards,43279250
+2022-23,Giannis Antetokounmpo,F,Milwaukee Bucks,42492492
+2022-23,Damian Lillard,G,Portland Trail Blazers,42492492
+2022-23,Kawhi Leonard,F,LA Clippers,42492492
+2022-23,Paul George,F,LA Clippers,42492492
+2022-23,Klay Thompson,G,Golden State Warriors,40600080
+2022-23,Kyrie Irving,G,Dallas Mavericks,38917057
+2022-23,Rudy Gobert,C,Minnesota Timberwolves,38172414
+2022-23,Anthony Davis,F,Los Angeles Lakers,37980720
+2022-23,Khris Middleton,F,Milwaukee Bucks,37948276
+2022-23,Jimmy Butler III,F,Miami Heat,37653300
+2022-23,Tobias Harris,F,Philadelphia 76ers,37633050
+2022-23,Zach LaVine,G,Chicago Bulls,37096500
+2022-23,Luka Doncic,G,Dallas Mavericks,37095000
+2022-23,Trae Young,G,Atlanta Hawks,37095000
+2022-23,Ben Simmons,G,Brooklyn Nets,35448672
+2022-23,Pascal Siakam,F,Toronto Raptors,35448672
+2022-23,Myles Turner,C,Indiana Pacers,35096500
+2022-23,Devin Booker,G,Phoenix Suns,33833400
+2022-23,Karl-Anthony Towns,C,Minnesota Timberwolves,33833400
+2022-23,Kristaps Porzingis,C,Washington Wizards,33833400
+2022-23,Jrue Holiday,G,Milwaukee Bucks,33665040
+2022-23,Joel Embiid,C,Philadelphia 76ers,33616770
+2022-23,Andrew Wiggins,F,Golden State Warriors,33616770
+2022-23,CJ McCollum,G,New Orleans Pelicans,33333333
+2022-23,Nikola Jokic,C,Denver Nuggets,33047804
+2022-23,James Harden,G,Philadelphia 76ers,33000000
+2022-23,Brandon Ingram,F,New Orleans Pelicans,31650600
+2022-23,Jamal Murray,G,Denver Nuggets,31650000
+2022-23,D'Angelo Russell,G,Los Angeles Lakers,31377750
+2022-23,Shai Gilgeous-Alexander,G,Oklahoma City Thunder,30913750
+2022-23,Deandre Ayton,C,Phoenix Suns,30913750
+2022-23,Michael Porter Jr.,F,Denver Nuggets,30913750
+2022-23,Donovan Mitchell,G,Cleveland Cavaliers,30913750
+2022-23,Bam Adebayo,C,Miami Heat,30351780
+2022-23,Gordon Hayward,SF,Charlotte Hornets,30075000
+2022-23,Jaren Jackson Jr.,F,Memphis Grizzlies,28946605
+2022-23,Jaylen Brown,G,Boston Celtics,28741071
+2022-23,Chris Paul,G,Phoenix Suns,28400000
+2022-23,Kyle Lowry,G,Miami Heat,28333334
+2022-23,De'Aaron Fox,G,Sacramento Kings,28103550
+2022-23,Jayson Tatum,F,Boston Celtics,28103500
+2022-23,Jalen Brunson,G,New York Knicks,27733332
+2022-23,DeMar DeRozan,G,Chicago Bulls,27300000
+2022-23,Al Horford,C,Boston Celtics,26500000
+2022-23,Draymond Green,F,Golden State Warriors,25806468
+2022-23,Julius Randle,F,New York Knicks,23760000
+2022-23,John Collins,F,Atlanta Hawks,23500000
+2022-23,Buddy Hield,G,Indiana Pacers,22768890
+2022-23,Mike Conley,G,Minnesota Timberwolves,22680000
+2022-23,Malcolm Brogdon,G,Boston Celtics,22600000
+2022-23,Anfernee Simons,G,Portland Trail Blazers,22321429
+2022-23,Nikola Vucevic,C,Chicago Bulls,22000000
+2022-23,Terry Rozier,G,Charlotte Hornets,21486283
+2022-23,Fred VanVleet,G,Toronto Raptors,21250000
+2022-23,Jerami Grant,F,Portland Trail Blazers,20955000
+2022-23,Mikal Bridges,G,Brooklyn Nets,20100000
+2022-23,Jarrett Allen,C,Cleveland Cavaliers,20000000
+2022-23,Aaron Gordon,F,Denver Nuggets,19690909
+2022-23,Tim Hardaway Jr.,G,Dallas Mavericks,19602273
+2022-23,Bojan Bogdanovic,SF,Detroit Pistons,19550000
+2022-23,Lonzo Ball,G,Utah Jazz,19534884
+2022-23,Spencer Dinwiddie,PG,Brooklyn Nets,19500000
+2022-23,Eric Bledsoe,SG,Portland Trail Blazers,19375000
+2022-23,Caris LeVert,G,Cleveland Cavaliers,18796296
+2022-23,Clint Capela,C,Atlanta Hawks,18706896
+2022-23,Joe Harris,SF,Brooklyn Nets,18642857
+2022-23,Domantas Sabonis,F,Sacramento Kings,18500000
+2022-23,Harrison Barnes,F,Sacramento Kings,18352273
+2022-23,Evan Fournier,SG,New York Knicks,18000000
+2022-23,Bogdan Bogdanovic,G,Atlanta Hawks,18000000
+2022-23,Steven Adams,C,Memphis Grizzlies,17926829
+2022-23,Gary Trent Jr.,G,Toronto Raptors,17505000
+2022-23,Jonathan Isaac,F,Orlando Magic,17400000
+2022-23,OG Anunoby,F,Toronto Raptors,17357143
+2022-23,Marcus Smart,G,Boston Celtics,17207141
+2022-23,Mitchell Robinson,C,New York Knicks,17045454
+2022-23,Duncan Robinson,F,Miami Heat,16902000
+2022-23,Derrick White,G,Boston Celtics,16892857
+2022-23,Norman Powell,G,LA Clippers,16758621
+2022-23,Dejounte Murray,G,Atlanta Hawks,16571120
+2022-23,Collin Sexton,G,Utah Jazz,16500000
+2022-23,Markelle Fultz,G,Orlando Magic,16500000
+2022-23,Lauri Markkanen,F,Utah Jazz,16475454
+2022-23,Marcus Morris Sr.,F,LA Clippers,16372093
+2022-23,Davis Bertans,SF,Dallas Mavericks,16000000
+2022-23,Jusuf Nurkic,C,Portland Trail Blazers,15625000
+2022-23,Malik Beasley,SG,Los Angeles Lakers,15558035
+2022-23,Luguentz Dort,G,Oklahoma City Thunder,15277778
+2022-23,Jonas Valanciunas,C,New Orleans Pelicans,14700000
+2022-23,Kevin Huerter,G,Sacramento Kings,14508929
+2022-23,Luke Kennard,G,Memphis Grizzlies,14415545
+2022-23,Christian Wood,F,Dallas Mavericks,14317460
+2022-23,Wendell Carter Jr.,C,Orlando Magic,14150000
+2022-23,Kentavious Caldwell-Pope,G,Denver Nuggets,14004703
+2022-23,Brook Lopez,C,Milwaukee Bucks,13906976
+2022-23,Doug McDermott,F,San Antonio Spurs,13750000
+2022-23,Zion Williamson,F,New Orleans Pelicans,13534817
+2022-23,Jordan Clarkson,G,Utah Jazz,13340000
+2022-23,Kyle Kuzma,F,Washington Wizards,13000000
+2022-23,Gary Harris,G,Orlando Magic,13000000
+2022-23,Josh Hart,G,New York Knicks,12960000
+2022-23,Dorian Finney-Smith,F,Brooklyn Nets,12939648
+2022-23,Chris Boucher,F,Toronto Raptors,12690000
+2022-23,Kelly Oubre Jr.,G,Charlotte Hornets,12600000
+2022-23,Marvin Bagley III,F,Detroit Pistons,12500000
+2022-23,Robert Covington,PF,LA Clippers,12307692
+2022-23,Kelly Olynyk,F,Utah Jazz,12195122
+2022-23,Josh Richardson,SG,New Orleans Pelicans,11615328
+2022-23,Devonte' Graham,PG,San Antonio Spurs,11550000
+2022-23,Dillon Brooks,F,Memphis Grizzlies,11400000
+2022-23,Richaun Holmes,F,Sacramento Kings,11215260
+2022-23,Dwight Powell,F,Dallas Mavericks,11080125
+2022-23,Paolo Banchero,F,Orlando Magic,11055120
+2022-23,Robert Williams III,C,Boston Celtics,10937502
+2022-23,RJ Barrett,F,New York Knicks,10900635
+2022-23,Nicolas Batum,F,LA Clippers,10843350
+2022-23,Bobby Portis,F,Milwaukee Bucks,10843350
+2022-23,Anthony Edwards,G,Minnesota Timberwolves,10733400
+2022-23,Cade Cunningham,G,Detroit Pistons,10552800
+2022-23,P.J. Tucker,PF,Philadelphia 76ers,10490000
+2022-23,Mo Bamba,C,Los Angeles Lakers,10300000
+2022-23,Talen Horton-Tucker,SF,Utah Jazz,10260000
+2022-23,Derrick Favors,F,Chicago Bulls,10183800
+2022-23,Jae Crowder,PF,Milwaukee Bucks,10183000
+2022-23,Ivica Zubac,C,LA Clippers,10123457
+2022-23,Alec Burks,SG,Detroit Pistons,10012800
+2022-23,Reggie Bullock Jr.,SF,Dallas Mavericks,10012800
+2022-23,Chet Holmgren,C,Oklahoma City Thunder,9891240
+2022-23,De'Andre Hunter,F,Atlanta Hawks,9835881
+2022-23,Larry Nance Jr.,F,New Orleans Pelicans,9672727
+2022-23,Ja Morant,G,Memphis Grizzlies,9603360
+2022-23,James Wiseman,C,Detroit Pistons,9603360
+2022-23,Landry Shamet,G,Phoenix Suns,9500000
+2022-23,Malik Monk,G,Sacramento Kings,9472219
+2022-23,Jalen Green,G,Houston Rockets,9441840
+2022-23,Jakob Poeltl,C,Toronto Raptors,9398148
+2022-23,Nerlens Noel,C,Brooklyn Nets,9240000
+2022-23,Dario Saric,F,Oklahoma City Thunder,9240000
+2022-23,Royce O'Neale,F,Brooklyn Nets,9200000
+2022-23,Monte Morris,PG,Washington Wizards,9125000
+2022-23,Mason Plumlee,C,LA Clippers,9080417
+2022-23,Alex Caruso,G,Chicago Bulls,9030000
+2022-23,Maxi Kleber,F,Dallas Mavericks,9000000
+2022-23,Darius Garland,G,Cleveland Cavaliers,8920795
+2022-23,Jabari Smith Jr.,F,Houston Rockets,8882640
+2022-23,Kyle Anderson,F,Minnesota Timberwolves,8780488
+2022-23,Victor Oladipo,SG,Miami Heat,8750000
+2022-23,Daniel Theis,C,Indiana Pacers,8694369
+2022-23,LaMelo Ball,G,Charlotte Hornets,8623920
+2022-23,Grayson Allen,G,Milwaukee Bucks,8500000
+2022-23,Nic Claxton,C,Brooklyn Nets,8500000
+2022-23,Seth Curry,G,Brooklyn Nets,8496500
+2022-23,Evan Mobley,C,Cleveland Cavaliers,8478720
+2022-23,Gary Payton II,G,Golden State Warriors,8300000
+2022-23,De'Anthony Melton,G,Philadelphia 76ers,8250000
+2022-23,T.J. McConnell,G,Indiana Pacers,8100000
+2022-23,Keegan Murray,F,Sacramento Kings,8008440
+2022-23,Thaddeus Young,F,Toronto Raptors,8000000
+2022-23,Taurean Prince,F,Minnesota Timberwolves,8000000
+2022-23,Kevon Looney,F,Golden State Warriors,8000000
+2022-23,Isaiah Hartenstein,C,New York Knicks,7804879
+2022-23,Delon Wright,G,Washington Wizards,7804878
+2022-23,Patrick Williams,F,Chicago Bulls,7775400
+2022-23,Scottie Barnes,F,Toronto Raptors,7644720
+2022-23,Cedi Osman,SF,Cleveland Cavaliers,7426088
+2022-23,Coby White,G,Chicago Bulls,7413955
+2022-23,Aron Baynes,C,Toronto Raptors,7350000
+2022-23,Zach Collins,F,San Antonio Spurs,7350000
+2022-23,Jaden Ivey,G,Detroit Pistons,7252200
+2022-23,Jae'Sean Tate,F,Houston Rockets,7065217
+2022-23,Isaac Okoro,F,Cleveland Cavaliers,7040880
+2022-23,Cody Martin,SF,Charlotte Hornets,7000000
+2022-23,Jalen Suggs,G,Orlando Magic,6922320
+2022-23,Jaxson Hayes,C,New Orleans Pelicans,6803012
+2022-23,Khem Birch,C,Toronto Raptors,6667500
+2022-23,Bennedict Mathurin,G,Indiana Pacers,6586800
+2022-23,Bruce Brown,G,Denver Nuggets,6479000
+2022-23,Joe Ingles,F,Milwaukee Bucks,6479000
+2022-23,Lonnie Walker IV,G,Los Angeles Lakers,6479000
+2022-23,Danilo Gallinari,PF,Milwaukee Bucks,6479000
+2022-23,Caleb Martin,F,Miami Heat,6479000
+2022-23,Patty Mills,PG,Brooklyn Nets,6479000
+2022-23,John Wall,PG,LA Clippers,6479000
+2022-23,Onyeka Okongwu,F,Atlanta Hawks,6395160
+2022-23,Jarrett Culver,G,Atlanta Hawks,6395160
+2022-23,Josh Giddey,G,Oklahoma City Thunder,6287280
+2022-23,Rui Hachimura,F,Los Angeles Lakers,6263188
+2022-23,Rudy Gay,SF,Utah Jazz,6184500
+2022-23,Shaedon Sharpe,G,Portland Trail Blazers,6012960
+2022-23,Otto Porter Jr.,SF,Toronto Raptors,6000000
+2022-23,Cameron Payne,PG,Phoenix Suns,6000000
+2022-23,Cam Reddish,SF,Portland Trail Blazers,5954454
+2022-23,Cameron Johnson,F,Brooklyn Nets,5887899
+2022-23,Ricky Rubio,PG,Cleveland Cavaliers,5853659
+2022-23,Kevin Knox II,F,Portland Trail Blazers,5845979
+2022-23,P.J. Washington,F,Charlotte Hornets,5808435
+2022-23,Jonathan Kuminga,F,Golden State Warriors,5739860
+2022-23,Pat Connaughton,G,Milwaukee Bucks,5728393
+2022-23,Tyler Herro,G,Miami Heat,5722116
+2022-23,Romeo Langford,SG,San Antonio Spurs,5634257
+2022-23,Killian Hayes,G,Detroit Pistons,5572680
+2022-23,Dyson Daniels,G,New Orleans Pelicans,5508600
+2022-23,JaVale McGee,C,Dallas Mavericks,5461219
+2022-23,Obi Toppin,F,New York Knicks,5348280
+2022-23,Franz Wagner,F,Orlando Magic,5258280
+2022-23,Kendrick Nunn,G,Washington Wizards,5250000
+2022-23,Hamidou Diallo,G,Detroit Pistons,5200000
+2022-23,Cory Joseph,PG,Detroit Pistons,5155500
+2022-23,Torrey Craig,SF,Phoenix Suns,5121951
+2022-23,Jeremy Sochan,F,San Antonio Spurs,5063520
+2022-23,David Nwaba,SF,Oklahoma City Thunder,5022000
+2022-23,Nickeil Alexander-Walker,G,Minnesota Timberwolves,5009633
+2022-23,Furkan Korkmaz,SG,Philadelphia 76ers,5000000
+2022-23,Dante Exum,G,Washington Wizards,5000000
+2022-23,Lou Williams,SG,Atlanta Hawks,5000000
+2022-23,Deni Avdija,F,Washington Wizards,4916160
+2022-23,Garrett Temple,G,New Orleans Pelicans,4910000
+2022-23,Davion Mitchell,G,Sacramento Kings,4833600
+2022-23,Johnny Davis,G,Washington Wizards,4810320
+2022-23,Ish Smith,PG,Denver Nuggets,4750000
+2022-23,Jalen Smith,F,Indiana Pacers,4670160
+2022-23,Ziaire Williams,F,Memphis Grizzlies,4591680
+2022-23,Ousmane Dieng,F,Oklahoma City Thunder,4569840
+2022-23,Maurice Harkless,SF,Houston Rockets,4564980
+2022-23,Donte DiVincenzo,G,Golden State Warriors,4500000
+2022-23,Jeff Green,F,Denver Nuggets,4500000
+2022-23,Devin Vassell,G,San Antonio Spurs,4437000
+2022-23,Matisse Thybulle,G,Portland Trail Blazers,4379527
+2022-23,Jarred Vanderbilt,F,Los Angeles Lakers,4374000
+2022-23,James Bouknight,SG,Charlotte Hornets,4362240
+2022-23,Brandon Clarke,F,Memphis Grizzlies,4343920
+2022-23,Jalen Williams,G,Oklahoma City Thunder,4341480
+2022-23,Grant Williams,F,Boston Celtics,4306281
+2022-23,Darius Bazley,F,Phoenix Suns,4264629
+2022-23,Tyrese Haliburton,G,Indiana Pacers,4215120
+2022-23,Nassir Little,SF,Portland Trail Blazers,4171548
+2022-23,Joshua Primo,G,San Antonio Spurs,4144320
+2022-23,Jalen Duren,C,Detroit Pistons,4124280
+2022-23,Danuel House Jr.,SF,Philadelphia 76ers,4105000
+2022-23,Justise Winslow,PF,Portland Trail Blazers,4097561
+2022-23,Dylan Windler,G,Cleveland Cavaliers,4037278
+2022-23,Chandler Hutchison,SF,Phoenix Suns,4019459
+2022-23,Kira Lewis Jr.,G,New Orleans Pelicans,4004280
+2022-23,Terence Davis,G,Sacramento Kings,4000000
+2022-23,George Hill,PG,Indiana Pacers,4000000
+2022-23,Chris Duarte,SG,Indiana Pacers,3936960
+2022-23,Ochai Agbaji,G,Utah Jazz,3918360
+2022-23,Alex Len,C,Sacramento Kings,3918000
+2022-23,Jordan Poole,G,Golden State Warriors,3901399
+2022-23,Keldon Johnson,F,San Antonio Spurs,3873025
+2022-23,Aaron Nesmith,G,Indiana Pacers,3804360
+2022-23,Mark Williams,C,Charlotte Hornets,3722040
+2022-23,Gabriel Deck,SF,Oklahoma City Thunder,3676852
+2022-23,Cole Anthony,G,Orlando Magic,3613680
+2022-23,Sekou Doumbouya,SF,Los Angeles Lakers,3613680
+2022-23,Moses Moody,G,Golden State Warriors,3562200
+2022-23,Corey Kispert,F,Washington Wizards,3552960
+2022-23,AJ Griffin,F,Atlanta Hawks,3536160
+2022-23,Mike Muscala,C,Boston Celtics,3500000
+2022-23,Georges Niang,F,Philadelphia 76ers,3465000
+2022-23,Chuma Okeke,F,Orlando Magic,3433320
+2022-23,Isaiah Stewart,C,Detroit Pistons,3433320
+2022-23,Amir Coffey,G,LA Clippers,3395062
+2022-23,Alperen Sengun,C,Houston Rockets,3375480
+2022-23,Tari Eason,F,Houston Rockets,3309160
+2022-23,Aleksej Pokusevski,F,Oklahoma City Thunder,3261480
+2022-23,Trey Burke,PG,Oklahoma City Thunder,3243750
+2022-23,Kevin Porter Jr.,G,Houston Rockets,3217631
+2022-23,Trey Murphy III,F,New Orleans Pelicans,3206640
+2022-23,Simone Fontecchio,F,Utah Jazz,3205128
+2022-23,Derrick Jones Jr.,F,Chicago Bulls,3200000
+2022-23,Andre Drummond,C,Chicago Bulls,3200000
+2022-23,Dalen Terry,G,Chicago Bulls,3191400
+2022-23,Kevin Love,F,Miami Heat,3114138
+2022-23,Josh Green,G,Dallas Mavericks,3098400
+2022-23,Jake LaRavia,F,Memphis Grizzlies,3047640
+2022-23,Tre Mann,G,Oklahoma City Thunder,3046200
+2022-23,Jordan Nwora,SF,Indiana Pacers,3000000
+2022-23,Sterling Brown,SF,Los Angeles Lakers,3000000
+2022-23,Luka Samanic,F,Utah Jazz,2959080
+2022-23,Saddiq Bey,F,Atlanta Hawks,2959080
+2022-23,Malaki Branham,F,San Antonio Spurs,2925600
+2022-23,Kai Jones,PF,Charlotte Hornets,2909040
+2022-23,Precious Achiuwa,F,Toronto Raptors,2840160
+2022-23,Christian Braun,G,Denver Nuggets,2808600
+2022-23,Jalen Johnson,F,Atlanta Hawks,2792640
+2022-23,Tyrese Maxey,G,Philadelphia 76ers,2726880
+2022-23,Bruno Fernando,F,Atlanta Hawks,2717391
+2022-23,Trey Lyles,F,Sacramento Kings,2700000
+2022-23,Walker Kessler,C,Utah Jazz,2696400
+2022-23,Marc Gasol,C,Memphis Grizzlies,2692991
+2022-23,Anthony Tolliver,PF,New Orleans Pelicans,2692991
+2022-23,Keon Johnson,G,Portland Trail Blazers,2681040
+2022-23,Charles Bassey,C,San Antonio Spurs,2600000
+2022-23,David Roddy,F,Memphis Grizzlies,2588640
+2022-23,Isaiah Jackson,F,Indiana Pacers,2573760
+2022-23,Zeke Nnaji,F,Denver Nuggets,2498760
+2022-23,MarJon Beauchamp,F,Milwaukee Bucks,2485200
+2022-23,Usman Garuba,PF,Houston Rockets,2471160
+2022-23,Montrezl Harrell,C,Philadelphia 76ers,2463490
+2022-23,Willy Hernangomez,C,New Orleans Pelicans,2443581
+2022-23,Blake Wesley,G,San Antonio Spurs,2385480
+2022-23,Josh Christopher,SG,Houston Rockets,2372160
+2022-23,Leandro Bolmaro,F,Utah Jazz,2353320
+2022-23,Immanuel Quickley,G,New York Knicks,2316240
+2022-23,Wendell Moore Jr.,F,Minnesota Timberwolves,2306520
+2022-23,John Konchar,G,Memphis Grizzlies,2300000
+2022-23,Damian Jones,C,Utah Jazz,2298385
+2022-23,Quentin Grimes,G,New York Knicks,2277000
+2022-23,Andrew Nembhard,G,Indiana Pacers,2244111
+2022-23,Nikola Jovic,F,Miami Heat,2239920
+2022-23,Payton Pritchard,G,Boston Celtics,2239200
+2022-23,Vlatko Cancar,SF,Denver Nuggets,2234359
+2022-23,Patrick Baldwin Jr.,G,Golden State Warriors,2226000
+2022-23,TyTy Washington Jr.,G,Houston Rockets,2210040
+2022-23,Bones Hyland,G,LA Clippers,2201520
+2022-23,Bol Bol,C,Orlando Magic,2200000
+2022-23,Peyton Watson,G,Denver Nuggets,2193960
+2022-23,Marquese Chriss,SF,Oklahoma City Thunder,2193920
+2022-23,Nik Stauskas,G,Indiana Pacers,2193920
+2022-23,Udoka Azubuike,C,Utah Jazz,2174880
+2022-23,Jaden McDaniels,F,Minnesota Timberwolves,2161440
+2022-23,Jordan McLaughlin,G,Minnesota Timberwolves,2160000
+2022-23,Malachi Flynn,PG,Toronto Raptors,2145720
+2022-23,Cam Thomas,G,Brooklyn Nets,2138160
+2022-23,Luke Kornet,C,Boston Celtics,2133278
+2022-23,Desmond Bane,G,Memphis Grizzlies,2130240
+2022-23,Jahlil Okafor,C,Indiana Pacers,2130023
+2022-23,Jaden Springer,G,Philadelphia 76ers,2125200
+2022-23,Day'Ron Sharpe,C,Brooklyn Nets,2109480
+2022-23,Jevon Carter,G,Milwaukee Bucks,2100000
+2022-23,Santi Aldama,F,Memphis Grizzlies,2094240
+2022-23,Frank Ntilikina,PG,Dallas Mavericks,2036318
+2022-23,Tony Bradley,C,Chicago Bulls,2036318
+2022-23,Jaylin Williams,F,Oklahoma City Thunder,2000000
+2022-23,Kenrich Williams,G,Oklahoma City Thunder,2000000
+2022-23,Abdel Nader,F,Melbourne Pnx,2000000
+2022-23,Danny Green,F,Cleveland Cavaliers,2000000
+2022-23,Caleb Houstan,F,Orlando Magic,2000000
+2022-23,Jeremiah Robinson-Earl,F,Oklahoma City Thunder,2000000
+2022-23,Garrison Mathews,G,Atlanta Hawks,2000000
+2022-23,Shake Milton,SG,Philadelphia 76ers,1977718
+2022-23,Edmond Sumner,PG,Brooklyn Nets,1968175
+2022-23,Jontay Porter,C,Toronto Raptors,1950000
+2022-23,Denzel Valentine,G,Boston Celtics,1939350
+2022-23,Jalen McDaniels,F,Philadelphia 76ers,1930681
+2022-23,Naz Reid,C,Minnesota Timberwolves,1930681
+2022-23,Terance Mann,G,LA Clippers,1930681
+2022-23,Jaylen Nowell,G,Minnesota Timberwolves,1930681
+2022-23,Daniel Gafford,F,Washington Wizards,1930681
+2022-23,Dean Wade,F,Cleveland Cavaliers,1930681
+2022-23,Lindy Waters III,F,Oklahoma City Thunder,1927896
+2022-23,Chimezie Metu,PF,Sacramento Kings,1910680
+2022-23,Davon Reed,SG,Los Angeles Lakers,1902133
+2022-23,Killian Tillie,SF,Memphis Grizzlies,1901625
+2022-23,Xavier Tillman,F,Memphis Grizzlies,1901625
+2022-23,Theo Maledon,PG,Charlotte Hornets,1900000
+2022-23,Wenyen Gabriel,F,Los Angeles Lakers,1878720
+2022-23,Moritz Wagner,C,Orlando Magic,1878720
+2022-23,Keita Bates-Diop,SF,San Antonio Spurs,1878720
+2022-23,Thanasis Antetokounmpo,F,Milwaukee Bucks,1878720
+2022-23,Oshae Brissett,SF,Indiana Pacers,1846738
+2022-23,Juancho Hernangomez,PF,Toronto Raptors,1836090
+2022-23,Anthony Gill,F,Washington Wizards,1836090
+2022-23,Isaiah Joe,G,Oklahoma City Thunder,1836090
+2022-23,Bismack Biyombo,C,Phoenix Suns,1836090
+2022-23,Juan Toscano-Anderson,F,Utah Jazz,1836090
+2022-23,Matthew Dellavedova,G,Sacramento Kings,1836090
+2022-23,Robin Lopez,C,Cleveland Cavaliers,1836090
+2022-23,Josh Okogie,G,Phoenix Suns,1836090
+2022-23,Drew Eubanks,F,Portland Trail Blazers,1836090
+2022-23,Damion Lee,SG,Phoenix Suns,1836090
+2022-23,Dennis Smith Jr.,G,Charlotte Hornets,1836090
+2022-23,Dennis Schroder,G,Los Angeles Lakers,1836090
+2022-23,Justin Jackson,F,Boston Celtics,1836090
+2022-23,Bryn Forbes,SG,Minnesota Timberwolves,1836090
+2022-23,T.J. Warren,SF,Phoenix Suns,1836090
+2022-23,Austin Rivers,SG,Minnesota Timberwolves,1836090
+2022-23,Thomas Bryant,C,Denver Nuggets,1836090
+2022-23,Udonis Haslem,PF,Miami Heat,1836090
+2022-23,Aaron Holiday,G,Atlanta Hawks,1836090
+2022-23,Frank Kaminsky,F,Houston Rockets,1836090
+2022-23,Rodney McGruder,G,Detroit Pistons,1836090
+2022-23,JaMychal Green,F,Golden State Warriors,1836090
+2022-23,Andre Iguodala,F,Golden State Warriors,1836090
+2022-23,Troy Brown Jr.,F,Los Angeles Lakers,1836090
+2022-23,Ryan Arcidiacono,G,Portland Trail Blazers,1836090
+2022-23,Taj Gibson,F,Washington Wizards,1836090
+2022-23,DeAndre Jordan,C,Denver Nuggets,1836090
+2022-23,Theo Pinson,G,Dallas Mavericks,1836090
+2022-23,Markieff Morris,PF,Dallas Mavericks,1836090
+2022-23,Raul Neto,PG,Cleveland Cavaliers,1836090
+2022-23,Matt Ryan,F,Minnesota Timberwolves,1836090
+2022-23,Nathan Knight,F,Minnesota Timberwolves,1836090
+2022-23,Svi Mykhailiuk,G,Charlotte Hornets,1836090
+2022-23,Noah Vonleh,PF,Boston Celtics,1836090
+2022-23,Blake Griffin,PF,Boston Celtics,1836090
+2022-23,Wesley Matthews,SG,Milwaukee Bucks,1836090
+2022-23,Wes Iwundu,F,Melbourne Pnx,1824003
+2022-23,Gabe Vincent,G,Miami Heat,1815677
+2022-23,Max Strus,G,Miami Heat,1815677
+2022-23,Javonte Green,G,Chicago Bulls,1815677
+2022-23,Juwan Morgan,F,LA Clippers,1815518
+2022-23,Herbert Jones,F,New Orleans Pelicans,1785000
+2022-23,Nick Richards,C,Charlotte Hornets,1782621
+2022-23,Lamar Stevens,F,Cleveland Cavaliers,1782621
+2022-23,Vernon Carey Jr.,C,Washington Wizards,1782621
+2022-23,Tre Jones,G,San Antonio Spurs,1782621
+2022-23,KZ Okpala,SF,Sacramento Kings,1782621
+2022-23,KJ Martin,F,Houston Rockets,1782621
+2022-23,Paul Reed,F,Philadelphia 76ers,1782621
+2022-23,Miye Oni,SF,Memphis Grizzlies,1782621
+2022-23,Yogi Ferrell,PG,LA Clippers,1782621
+2022-23,Alen Smailagic,PF,Golden State Warriors,1782621
+2022-23,Naji Marshall,F,New Orleans Pelicans,1782621
+2022-23,Yuta Watanabe,SF,Brooklyn Nets,1762796
+2022-23,Khyri Thomas,SG,Houston Rockets,1762796
+2022-23,Omer Yurtseven,C,Miami Heat,1752638
+2022-23,Saben Lee,G,Philadelphia 76ers,1752638
+2022-23,Devin Cannady,G,Orlando Magic,1752638
+2022-23,Luca Vildoza,G,Milwaukee Bucks,1752638
+2022-23,Rayjon Tucker,G,Milwaukee Bucks,1752638
+2022-23,Haywood Highsmith,F,Miami Heat,1752638
+2022-23,Malik Fitts,F,LA Clippers,1752638
+2022-23,Paul Watson,SG,Oklahoma City Thunder,1701593
+2022-23,Charlie Brown Jr.,G,Memphis Grizzlies,1701593
+2022-23,Kelan Martin,SG,New Orleans Pelicans,1701593
+2022-23,Mfiondu Kabengele,C,Boston Celtics,1701593
+2022-23,Sam Dekker,F,Toronto Raptors,1669178
+2022-23,Jarrell Brantley,PF,Utah Jazz,1669178
+2022-23,E'Twaun Moore,G,Orlando Magic,1669178
+2022-23,Solomon Hill,SF,New York Knicks,1669178
+2022-23,Trevor Ariza,SF,Los Angeles Lakers,1669178
+2022-23,Semi Ojeleye,PF,LA Clippers,1669178
+2022-23,Kevin Pangos,G,Cleveland Cavaliers,1669178
+2022-23,Jabari Parker,PF,Boston Celtics,1669178
+2022-23,Enes Freedom,C,Houston Rockets,1669178
+2022-23,Jericho Sims,C,New York Knicks,1639842
+2022-23,Kessler Edwards,F,Sacramento Kings,1637966
+2022-23,Trevelin Queen,SG,Indiana Pacers,1637966
+2022-23,Isaiah Todd,PF,Washington Wizards,1575000
+2022-23,JT Thor,F,Charlotte Hornets,1563518
+2022-23,Jared Butler,G,Oklahoma City Thunder,1563518
+2022-23,Isaiah Livers,F,Detroit Pistons,1563518
+2022-23,Jason Preston,G,LA Clippers,1563518
+2022-23,Aaron Wiggins,G,Oklahoma City Thunder,1563518
+2022-23,Miles McBride,G,New York Knicks,1563518
+2022-23,Duane Washington Jr.,PG,Phoenix Suns,1563518
+2022-23,Trendon Watford,F,Portland Trail Blazers,1563518
+2022-23,Daishen Nix,SG,Houston Rockets,1563518
+2022-23,Austin Reaves,G,Los Angeles Lakers,1563518
+2022-23,Brandon Boston Jr.,G,LA Clippers,1563518
+2022-23,Jock Landale,C,Phoenix Suns,1563518
+2022-23,Greg Brown III,PF,Portland Trail Blazers,1563518
+2022-23,Marko Simonovic,C,Chicago Bulls,1563518
+2022-23,Ayo Dosunmu,G,Chicago Bulls,1563518
+2022-23,Terry Taylor,F,Chicago Bulls,1563518
+2022-23,Jose Alvarado,G,New Orleans Pelicans,1563518
+2022-23,Sam Hauser,F,Boston Celtics,1563518
+2022-23,Vit Krejci,G,Atlanta Hawks,1563518
+2022-23,Dalano Banton,F,Toronto Raptors,1563318
+2022-23,Jahmi'us Ramsey,PG,Toronto Raptors,1517981
+2022-23,Daniel Oturu,C,Toronto Raptors,1517981
+2022-23,Caleb Homesley,SG,Washington Wizards,1517981
+2022-23,Mamadi Diakite,F,Cleveland Cavaliers,1517981
+2022-23,Elijah Bryant,SG,Milwaukee Bucks,1517981
+2022-23,Deividas Sirvydis,F,Indiana Pacers,1517981
+2022-23,Christian Koloko,C,Toronto Raptors,1500000
+2022-23,Tyus Jones,G,Memphis Grizzlies,1500000
+2022-23,Alize Johnson,F,San Antonio Spurs,1392896
+2022-23,Kemba Walker,PG,Dallas Mavericks,1392896
+2022-23,Stanley Johnson,SF,San Antonio Spurs,1245164
+2022-23,Kennedy Chandler,G,Memphis Grizzlies,1200000
+2022-23,Alfonzo McKinnie,F,Chicago Bulls,1090007
+2022-23,Bryce McGowens,G,Charlotte Hornets,1075000
+2022-23,Chima Moneke,F,Sacramento Kings,1017781
+2022-23,Jabari Walker,F,Portland Trail Blazers,1017781
+2022-23,Josh Minott,F,Minnesota Timberwolves,1017781
+2022-23,Tyrese Martin,G,Atlanta Hawks,1017781
+2022-23,Ryan Rollins,G,Golden State Warriors,1017781
+2022-23,Max Christie,G,Los Angeles Lakers,1017781
+2022-23,Jaden Hardy,G,Dallas Mavericks,1017781
+2022-23,Kenneth Lofton Jr.,F,Memphis Grizzlies,1000000
+2022-23,Luka Garza,C,Minnesota Timberwolves,925258
+2022-23,Jordan Goodwin,G,Washington Wizards,900000
+2022-23,Sam Merrill,G,Cleveland Cavaliers,850000
+2022-23,Kris Dunn,G,Utah Jazz,735819
+2022-23,Michael Carter-Williams,G,Orlando Magic,652829
+2022-23,Gorgui Dieng,C,San Antonio Spurs,622582
+2022-23,Goga Bitadze,C,Orlando Magic,612181
+2022-23,Boban Marjanovic,C,Houston Rockets,601478
+2022-23,James Johnson,F,Indiana Pacers,590926
+2022-23,Terrence Ross,G,Phoenix Suns,580373
+2022-23,Dewayne Dedmon,C,Philadelphia 76ers,580373
+2022-23,Reggie Jackson,PG,Denver Nuggets,580373
+2022-23,Justin Holiday,F,Dallas Mavericks,569821
+2022-23,Keifer Sykes,G,Indiana Pacers,558345
+2022-23,Eugene Omoruyi,F,Detroit Pistons,555402
+2022-23,Joe Wieskamp,SF,Toronto Raptors,554989
+2022-23,PJ Dozier,G,Sacramento Kings,539450
+2022-23,DeAndre' Bembry,SG,Milwaukee Bucks,518021
+2022-23,Cody Zeller,C,Miami Heat,517060
+2022-23,Admiral Schofield,SF,Orlando Magic,516508
+2022-23,Russell Westbrook,G,LA Clippers,495955
+2022-23,R.J. Hampton,G,Detroit Pistons,485403
+2022-23,Ish Wainright,F,Phoenix Suns,474851
+2022-23,Will Barton,G,Toronto Raptors,432642
+2022-23,Isaiah Roby,PF,San Antonio Spurs,400000
+2022-23,Goran Dragic,PG,Milwaukee Bucks,390433
+2022-23,Sandro Mamukelashvili,F,San Antonio Spurs,357717
+2022-23,Patrick Beverley,PG,Chicago Bulls,357717
+2022-23,Carlik Jones,G,Chicago Bulls,357717
+2022-23,DaQuan Jeffries,G,Sacramento Kings,300000
+2022-23,Meyers Leonard,C,Milwaukee Bucks,284911
+2022-23,D.J. Augustin,G,Houston Rockets,189940
+2022-23,Xavier Cooks,G,Washington Wizards,140384
+2022-23,Nate Williams,G,Portland Trail Blazers,52644
+2022-23,Kobi Simmons,G,Charlotte Hornets,32795
+2022-23,Justin Champagnie,F,Boston Celtics,28241
+2022-23,David Duke Jr.,G,Brooklyn Nets,28241
+2022-23,Moses Brown,C,Brooklyn Nets,19186
+2022-23,Shaquille Harrison,G,Portland Trail Blazers,12260
+2022-23,Willie Cauley-Stein,C,Houston Rockets,10552
+2022-23,Tristan Thompson,C,Cleveland Cavaliers,10552
+2022-23,Xavier Sneed,F,Charlotte Hornets,8558
+2023-24,Stephen Curry,G,Golden State Warriors,51915615
+2023-24,Kevin Durant,F,Phoenix Suns,47649433
+2023-24,LeBron James,F,Los Angeles Lakers,47607350
+2023-24,Nikola Jokic,C,Denver Nuggets,47607350
+2023-24,Joel Embiid,C,Philadelphia 76ers,46900000
+2023-24,Bradley Beal,G,Phoenix Suns,46741590
+2023-24,Giannis Antetokounmpo,F,Milwaukee Bucks,45640084
+2023-24,Damian Lillard,G,Milwaukee Bucks,45640084
+2023-24,Kawhi Leonard,F,LA Clippers,45640084
+2023-24,Paul George,F,LA Clippers,45640084
+2023-24,Jimmy Butler III,F,Miami Heat,45183960
+2023-24,Klay Thompson,G,Golden State Warriors,43219440
+2023-24,Rudy Gobert,C,Minnesota Timberwolves,41000000
+2023-24,Fred VanVleet,G,Houston Rockets,40806300
+2023-24,Anthony Davis,F,Los Angeles Lakers,40600080
+2023-24,Luka Doncic,G,Dallas Mavericks,40064220
+2023-24,Zach LaVine,G,Chicago Bulls,40064220
+2023-24,Trae Young,G,Atlanta Hawks,40064220
+2023-24,Tobias Harris,F,Philadelphia 76ers,39270150
+2023-24,Ben Simmons,G,Brooklyn Nets,37893408
+2023-24,Pascal Siakam,F,Indiana Pacers,37893408
+2023-24,Kyrie Irving,G,Dallas Mavericks,37037037
+2023-24,Jrue Holiday,G,Boston Celtics,36861707
+2023-24,Devin Booker,G,Phoenix Suns,36016200
+2023-24,Karl-Anthony Towns,C,Minnesota Timberwolves,36016200
+2023-24,Kristaps Porzingis,C,Boston Celtics,36016200
+2023-24,CJ McCollum,G,New Orleans Pelicans,35802469
+2023-24,James Harden,G,LA Clippers,35640000
+2023-24,Ja Morant,G,Memphis Grizzlies,34005250
+2023-24,Darius Garland,G,Cleveland Cavaliers,34005250
+2023-24,Zion Williamson,F,New Orleans Pelicans,34005250
+2023-24,Jamal Murray,G,Denver Nuggets,33833400
+2023-24,Brandon Ingram,F,New Orleans Pelicans,33833400
+2023-24,Shai Gilgeous-Alexander,G,Oklahoma City Thunder,33386850
+2023-24,Michael Porter Jr.,F,Denver Nuggets,33386850
+2023-24,Donovan Mitchell,G,Cleveland Cavaliers,33162030
+2023-24,De'Aaron Fox,G,Sacramento Kings,32600060
+2023-24,Bam Adebayo,C,Miami Heat,32600060
+2023-24,Jayson Tatum,F,Boston Celtics,32600060
+2023-24,Deandre Ayton,C,Portland Trail Blazers,32459438
+2023-24,Jaylen Brown,G,Boston Celtics,31830357
+2023-24,Gordon Hayward,SF,Oklahoma City Thunder,31500000
+2023-24,Chris Paul,G,Golden State Warriors,30800000
+2023-24,Domantas Sabonis,F,Sacramento Kings,30600000
+2023-24,Khris Middleton,F,Milwaukee Bucks,29320988
+2023-24,DeMar DeRozan,G,Chicago Bulls,28600000
+2023-24,Julius Randle,F,New York Knicks,28226880
+2023-24,Jordan Poole,G,Washington Wizards,27955357
+2023-24,Jerami Grant,F,Portland Trail Blazers,27586207
+2023-24,Jaren Jackson Jr.,F,Memphis Grizzlies,27102202
+2023-24,Tyler Herro,G,Miami Heat,27000000
+2023-24,Jalen Brunson,G,New York Knicks,26346666
+2023-24,Cameron Johnson,F,Brooklyn Nets,25679348
+2023-24,Kyle Kuzma,F,Washington Wizards,25568182
+2023-24,John Collins,F,Utah Jazz,25340000
+2023-24,Brook Lopez,C,Milwaukee Bucks,25000000
+2023-24,Mike Conley,G,Minnesota Timberwolves,24360000
+2023-24,Andrew Wiggins,F,Golden State Warriors,24330357
+2023-24,Anfernee Simons,G,Portland Trail Blazers,24107143
+2023-24,RJ Barrett,F,Toronto Raptors,23883929
+2023-24,Jordan Clarkson,G,Utah Jazz,23487629
+2023-24,Dillon Brooks,F,Houston Rockets,22627671
+2023-24,Malcolm Brogdon,G,Portland Trail Blazers,22500000
+2023-24,Draymond Green,F,Golden State Warriors,22321429
+2023-24,Aaron Gordon,F,Denver Nuggets,22266182
+2023-24,Terry Rozier,G,Miami Heat,22205221
+2023-24,Bruce Brown,G,Toronto Raptors,22000000
+2023-24,Mikal Bridges,G,Brooklyn Nets,21700000
+2023-24,Myles Turner,C,Indiana Pacers,20975000
+2023-24,Clint Capela,C,Atlanta Hawks,20616000
+2023-24,Lonzo Ball,G,Utah Jazz,20465117
+2023-24,De'Andre Hunter,F,Atlanta Hawks,20089286
+2023-24,Keldon Johnson,F,San Antonio Spurs,20000000
+2023-24,Bojan Bogdanovic,SF,New York Knicks,20000000
+2023-24,Jarrett Allen,C,Cleveland Cavaliers,20000000
+2023-24,Joe Harris,SF,Detroit Pistons,19928571
+2023-24,Jakob Poeltl,C,Toronto Raptors,19500000
+2023-24,Buddy Hield,G,Philadelphia 76ers,19279841
+2023-24,Evan Fournier,SG,Detroit Pistons,18857143
+2023-24,Marcus Smart,G,Memphis Grizzlies,18833712
+2023-24,Bogdan Bogdanovic,G,Atlanta Hawks,18700000
+2023-24,OG Anunoby,F,New York Knicks,18642857
+2023-24,Gary Trent Jr.,G,Toronto Raptors,18560000
+2023-24,Nikola Vucevic,C,Chicago Bulls,18518519
+2023-24,Derrick White,G,Boston Celtics,18357143
+2023-24,Dejounte Murray,G,Atlanta Hawks,18214000
+2023-24,Duncan Robinson,F,Miami Heat,18154000
+2023-24,Norman Powell,G,LA Clippers,18000000
+2023-24,Tim Hardaway Jr.,G,Dallas Mavericks,17897728
+2023-24,Jonathan Isaac,F,Orlando Magic,17400000
+2023-24,Collin Sexton,G,Utah Jazz,17325000
+2023-24,D'Angelo Russell,G,Los Angeles Lakers,17307693
+2023-24,Lauri Markkanen,F,Utah Jazz,17259999
+2023-24,Marcus Morris Sr.,F,Cleveland Cavaliers,17116279
+2023-24,Davis Bertans,SF,Charlotte Hornets,17000000
+2023-24,Harrison Barnes,F,Sacramento Kings,17000000
+2023-24,Markelle Fultz,G,Orlando Magic,17000000
+2023-24,Jusuf Nurkic,C,Phoenix Suns,16875000
+2023-24,P.J. Washington,F,Dallas Mavericks,16847826
+2023-24,Kevin Porter Jr.,G,Orlando Magic,15860000
+2023-24,Rui Hachimura,F,Los Angeles Lakers,15740741
+2023-24,Mitchell Robinson,C,New York Knicks,15681818
+2023-24,Kevin Huerter,G,Sacramento Kings,15669643
+2023-24,Jonas Valanciunas,C,New Orleans Pelicans,15435000
+2023-24,Luke Kennard,G,Memphis Grizzlies,15418363
+2023-24,Caris LeVert,G,Cleveland Cavaliers,15384616
+2023-24,Luguentz Dort,G,Oklahoma City Thunder,15277778
+2023-24,Kentavious Caldwell-Pope,G,Denver Nuggets,14704938
+2023-24,Max Strus,G,Cleveland Cavaliers,14487684
+2023-24,Tyus Jones,G,Washington Wizards,14000000
+2023-24,Dorian Finney-Smith,F,Brooklyn Nets,13932008
+2023-24,Doug McDermott,F,Indiana Pacers,13750000
+2023-24,Wendell Carter Jr.,C,Orlando Magic,13050000
+2023-24,Gary Harris,G,Orlando Magic,13000000
+2023-24,Josh Hart,G,New York Knicks,12960000
+2023-24,Naz Reid,C,Minnesota Timberwolves,12950400
+2023-24,Steven Adams,C,Houston Rockets,12600000
+2023-24,Brandon Clarke,F,Memphis Grizzlies,12500000
+2023-24,Marvin Bagley III,F,Washington Wizards,12500000
+2023-24,Dennis Schroder,G,Brooklyn Nets,12405000
+2023-24,Daniel Gafford,F,Dallas Mavericks,12402000
+2023-24,Grant Williams,F,Charlotte Hornets,12325581
+2023-24,Kelly Olynyk,F,Toronto Raptors,12195122
+2023-24,Victor Wembanyama,F,San Antonio Spurs,12160680
+2023-24,James Wiseman,C,Detroit Pistons,12119400
+2023-24,Devonte' Graham,PG,San Antonio Spurs,12100000
+2023-24,Richaun Holmes,F,Washington Wizards,12046020
+2023-24,Austin Reaves,G,Los Angeles Lakers,12015150
+2023-24,Herbert Jones,F,New Orleans Pelicans,12015150
+2023-24,Chris Boucher,F,Toronto Raptors,11750000
+2023-24,Nicolas Batum,F,Philadelphia 76ers,11710818
+2023-24,Bobby Portis,F,Milwaukee Bucks,11710818
+2023-24,Robert Covington,PF,Philadelphia 76ers,11692308
+2023-24,Paolo Banchero,F,Orlando Magic,11608080
+2023-24,Robert Williams III,C,Portland Trail Blazers,11571429
+2023-24,Coby White,G,Chicago Bulls,11111111
+2023-24,Cade Cunningham,G,Detroit Pistons,11055240
+2023-24,Talen Horton-Tucker,SF,Utah Jazz,11020000
+2023-24,P.J. Tucker,PF,LA Clippers,11014500
+2023-24,Joe Ingles,F,Orlando Magic,11000000
+2023-24,Maxi Kleber,F,Dallas Mavericks,11000000
+2023-24,Donte DiVincenzo,G,New York Knicks,10960000
+2023-24,Ivica Zubac,C,LA Clippers,10933333
+2023-24,LaMelo Ball,G,Charlotte Hornets,10900635
+2023-24,Brandon Miller,F,Charlotte Hornets,10880400
+2023-24,Terance Mann,G,LA Clippers,10576923
+2023-24,Matisse Thybulle,G,Portland Trail Blazers,10500000
+2023-24,Gabe Vincent,G,Los Angeles Lakers,10500000
+2023-24,Alec Burks,SG,New York Knicks,10489600
+2023-24,Chet Holmgren,C,Oklahoma City Thunder,10386000
+2023-24,Larry Nance Jr.,F,New Orleans Pelicans,10375000
+2023-24,Landry Shamet,G,Washington Wizards,10250000
+2023-24,Al Horford,C,Boston Celtics,10000000
+2023-24,Malik Monk,G,Sacramento Kings,9945830
+2023-24,Tre Jones,G,San Antonio Spurs,9895833
+2023-24,Jalen Green,G,Houston Rockets,9891480
+2023-24,Patrick Williams,F,Chicago Bulls,9835881
+2023-24,Monte Morris,PG,Minnesota Timberwolves,9800926
+2023-24,Scoot Henderson,G,Portland Trail Blazers,9770880
+2023-24,Nic Claxton,C,Brooklyn Nets,9625000
+2023-24,Jeff Green,F,Houston Rockets,9600000
+2023-24,Royce O'Neale,F,Phoenix Suns,9500000
+2023-24,Alex Caruso,G,Chicago Bulls,9460000
+2023-24,Victor Oladipo,SG,Guangzhou Loong-Lions,9450000
+2023-24,Pat Connaughton,G,Milwaukee Bucks,9423869
+2023-24,Jabari Smith Jr.,F,Houston Rockets,9326520
+2023-24,Isaiah Hartenstein,C,New York Knicks,9245121
+2023-24,Anthony Edwards,G,Minnesota Timberwolves,9219512
+2023-24,Kyle Anderson,F,Minnesota Timberwolves,9219512
+2023-24,Grayson Allen,G,Phoenix Suns,8925000
+2023-24,Isaac Okoro,F,Cleveland Cavaliers,8920795
+2023-24,Evan Mobley,C,Cleveland Cavaliers,8882760
+2023-24,Amen Thompson,G,Houston Rockets,8809320
+2023-24,Georges Niang,F,Cleveland Cavaliers,8800000
+2023-24,Gary Payton II,G,Golden State Warriors,8715000
+2023-24,T.J. McConnell,G,Indiana Pacers,8700000
+2023-24,Keegan Murray,F,Sacramento Kings,8409000
+2023-24,Onyeka Okongwu,F,Atlanta Hawks,8109063
+2023-24,Scottie Barnes,F,Toronto Raptors,8008560
+2023-24,Trey Lyles,F,Sacramento Kings,8000000
+2023-24,De'Anthony Melton,G,Philadelphia 76ers,8000000
+2023-24,Moritz Wagner,C,Orlando Magic,8000000
+2023-24,Jock Landale,C,Houston Rockets,8000000
+2023-24,Ausar Thompson,G,Detroit Pistons,7977480
+2023-24,Miles Bridges,F,Charlotte Hornets,7921301
+2023-24,Vasilije Micic,G,Charlotte Hornets,7723000
+2023-24,Paul Reed,F,Philadelphia 76ers,7723000
+2023-24,Zach Collins,F,San Antonio Spurs,7700000
+2023-24,Jaden Ivey,G,Detroit Pistons,7641480
+2023-24,Cody Martin,SF,Charlotte Hornets,7560000
+2023-24,Kevon Looney,F,Golden State Warriors,7500000
+2023-24,Taurean Prince,F,Los Angeles Lakers,7455000
+2023-24,Killian Hayes,G,Detroit Pistons,7413955
+2023-24,Jalen Suggs,G,Orlando Magic,7252080
+2023-24,Anthony Black,G,Orlando Magic,7245480
+2023-24,Khem Birch,C,San Antonio Spurs,6985000
+2023-24,Bennedict Mathurin,G,Indiana Pacers,6916080
+2023-24,Obi Toppin,F,Indiana Pacers,6803012
+2023-24,Caleb Martin,F,Miami Heat,6802950
+2023-24,Cedi Osman,SF,San Antonio Spurs,6718842
+2023-24,Bilal Coulibaly,G,Washington Wizards,6614280
+2023-24,Josh Giddey,G,Oklahoma City Thunder,6587040
+2023-24,Cameron Payne,PG,Philadelphia 76ers,6500000
+2023-24,Jae'Sean Tate,F,Houston Rockets,6500000
+2023-24,Ayo Dosunmu,G,Chicago Bulls,6481481
+2023-24,Rudy Gay,SF,Golden State Warriors,6479000
+2023-24,Sasha Vezenkov,F,Sacramento Kings,6341464
+2023-24,Shaedon Sharpe,G,Portland Trail Blazers,6313800
+2023-24,Otto Porter Jr.,SF,Toronto Raptors,6300000
+2023-24,Deni Avdija,F,Washington Wizards,6263188
+2023-24,Nassir Little,SF,Phoenix Suns,6250000
+2023-24,Jevon Carter,G,Chicago Bulls,6190476
+2023-24,Kenrich Williams,G,Oklahoma City Thunder,6175000
+2023-24,Ricky Rubio,PG,Cleveland Cavaliers,6146342
+2023-24,Jarace Walker,F,Indiana Pacers,6059520
+2023-24,Jonathan Kuminga,F,Golden State Warriors,6012840
+2023-24,Devin Vassell,G,San Antonio Spurs,5887899
+2023-24,Tyrese Haliburton,G,Indiana Pacers,5808435
+2023-24,Dyson Daniels,G,New Orleans Pelicans,5784120
+2023-24,Kira Lewis Jr.,G,Utah Jazz,5722116
+2023-24,Dean Wade,F,Cleveland Cavaliers,5709877
+2023-24,Aaron Nesmith,G,Indiana Pacers,5634257
+2023-24,Jalen Smith,F,Indiana Pacers,5604192
+2023-24,Taylor Hendricks,F,Utah Jazz,5569920
+2023-24,Cole Anthony,G,Orlando Magic,5539771
+2023-24,Franz Wagner,F,Orlando Magic,5508720
+2023-24,Garrett Temple,G,Toronto Raptors,5401000
+2023-24,Furkan Korkmaz,SG,Philadelphia 76ers,5370370
+2023-24,Jeremy Sochan,F,San Antonio Spurs,5316960
+2023-24,Cason Wallace,G,Oklahoma City Thunder,5291000
+2023-24,Chuma Okeke,F,Orlando Magic,5266713
+2023-24,Isaiah Stewart,C,Detroit Pistons,5266713
+2023-24,Davion Mitchell,G,Sacramento Kings,5063760
+2023-24,Johnny Davis,G,Washington Wizards,5050800
+2023-24,Jett Howard,G,Orlando Magic,5026800
+2023-24,Nick Richards,C,Charlotte Hornets,5000000
+2023-24,Reggie Jackson,PG,Denver Nuggets,5000000
+2023-24,Mason Plumlee,C,LA Clippers,5000000
+2023-24,Ziaire Williams,F,Memphis Grizzlies,4810200
+2023-24,Ousmane Dieng,F,Oklahoma City Thunder,4798440
+2023-24,Dereck Lively II,C,Dallas Mavericks,4775640
+2023-24,Josh Green,G,Dallas Mavericks,4765339
+2023-24,Jarred Vanderbilt,F,Los Angeles Lakers,4698000
+2023-24,Nickeil Alexander-Walker,G,Minnesota Timberwolves,4687500
+2023-24,James Bouknight,SG,Charlotte Hornets,4570080
+2023-24,Jalen Williams,G,Oklahoma City Thunder,4558680
+2023-24,Saddiq Bey,F,Atlanta Hawks,4556983
+2023-24,Gradey Dick,G,Toronto Raptors,4536720
+2023-24,Jalen McDaniels,F,Toronto Raptors,4516000
+2023-24,Precious Achiuwa,F,New York Knicks,4379527
+2023-24,Tyrese Maxey,G,Philadelphia 76ers,4343920
+2023-24,Jalen Duren,C,Detroit Pistons,4330680
+2023-24,Danuel House Jr.,SF,Philadelphia 76ers,4310250
+2023-24,Jordan Hawkins,G,New Orleans Pelicans,4310160
+2023-24,Zeke Nnaji,F,Denver Nuggets,4306281
+2023-24,Immanuel Quickley,G,Toronto Raptors,4171548
+2023-24,Chris Duarte,SG,Sacramento Kings,4124400
+2023-24,Ochai Agbaji,G,Toronto Raptors,4114200
+2023-24,Kobe Bufkin,G,Atlanta Hawks,4094280
+2023-24,Payton Pritchard,G,Boston Celtics,4037278
+2023-24,Seth Curry,G,Charlotte Hornets,4000000
+2023-24,Troy Brown Jr.,F,Detroit Pistons,4000000
+2023-24,Dwight Powell,F,Dallas Mavericks,4000000
+2023-24,Moses Moody,G,Golden State Warriors,3918480
+2023-24,Mark Williams,C,Charlotte Hornets,3908160
+2023-24,Jaden McDaniels,F,Minnesota Timberwolves,3901399
+2023-24,Keyonte George,G,Utah Jazz,3889800
+2023-24,Malachi Flynn,PG,Detroit Pistons,3873025
+2023-24,Desmond Bane,G,Memphis Grizzlies,3845083
+2023-24,Kevin Love,F,Miami Heat,3835738
+2023-24,Russell Westbrook,G,LA Clippers,3835738
+2023-24,Corey Kispert,F,Washington Wizards,3722040
+2023-24,AJ Griffin,F,Atlanta Hawks,3712920
+2023-24,Jalen Hood-Schifino,G,Los Angeles Lakers,3695040
+2023-24,Amir Coffey,G,LA Clippers,3666667
+2023-24,Alperen Sengun,C,Houston Rockets,3536280
+2023-24,Tari Eason,F,Houston Rockets,3527160
+2023-24,Jaime Jaquez Jr.,F,Miami Heat,3510600
+2023-24,Mike Muscala,C,Oklahoma City Thunder,3500000
+2023-24,Andre Drummond,C,Chicago Bulls,3360000
+2023-24,Trey Murphy III,F,New Orleans Pelicans,3359280
+2023-24,Brandin Podziemski,G,Golden State Warriors,3352440
+2023-24,Dalen Terry,G,Chicago Bulls,3350760
+2023-24,Cam Whitmore,F,Houston Rockets,3218160
+2023-24,Jake LaRavia,F,Memphis Grizzlies,3199920
+2023-24,Derrick Rose,PG,Memphis Grizzlies,3196448
+2023-24,Eric Gordon,G,Phoenix Suns,3196448
+2023-24,Tre Mann,G,Charlotte Hornets,3191280
+2023-24,Noah Clowney,F,Brooklyn Nets,3089520
+2023-24,Malaki Branham,F,San Antonio Spurs,3071880
+2023-24,Simone Fontecchio,F,Detroit Pistons,3044872
+2023-24,Jordan Nwora,SF,Toronto Raptors,3000000
+2023-24,Julian Champagnie,F,San Antonio Spurs,3000000
+2023-24,Dante Exum,G,Dallas Mavericks,3000000
+2023-24,Dariq Whitehead,F,Brooklyn Nets,2966040
+2023-24,Christian Braun,G,Denver Nuggets,2949120
+2023-24,Jalen Johnson,F,Atlanta Hawks,2925360
+2023-24,Josh Richardson,SG,Miami Heat,2891467
+2023-24,Kris Murray,F,Portland Trail Blazers,2847480
+2023-24,Walker Kessler,C,Utah Jazz,2831160
+2023-24,Josh Okogie,G,Phoenix Suns,2815937
+2023-24,Keon Johnson,G,Brooklyn Nets,2808720
+2023-24,Omer Yurtseven,C,Utah Jazz,2800000
+2023-24,Kyle Lowry,G,Philadelphia 76ers,2795839
+2023-24,Olivier-Maxence Prosper,F,Dallas Mavericks,2733360
+2023-24,David Roddy,F,Phoenix Suns,2718240
+2023-24,Christian Wood,F,Los Angeles Lakers,2709849
+2023-24,Isaiah Jackson,F,Indiana Pacers,2696280
+2023-24,Marcus Sasser,G,Detroit Pistons,2623680
+2023-24,MarJon Beauchamp,F,Milwaukee Bucks,2609400
+2023-24,Charles Bassey,C,San Antonio Spurs,2600000
+2023-24,Kris Dunn,G,Utah Jazz,2586665
+2023-24,Damian Jones,C,Cleveland Cavaliers,2586665
+2023-24,Bruno Fernando,F,Atlanta Hawks,2581522
+2023-24,Willy Hernangomez,C,New Orleans Pelicans,2559942
+2023-24,Ben Sheppard,G,Indiana Pacers,2537160
+2023-24,Damion Lee,SG,Phoenix Suns,2528233
+2023-24,Thomas Bryant,C,Miami Heat,2528233
+2023-24,Torrey Craig,SF,Chicago Bulls,2528233
+2023-24,Blake Wesley,G,San Antonio Spurs,2504640
+2023-24,Josh Christopher,SG,Miami Heat,2485200
+2023-24,Nick Smith Jr.,G,Charlotte Hornets,2463960
+2023-24,Brice Sensabaugh,F,Utah Jazz,2448600
+2023-24,Ty Jerome,G,Cleveland Cavaliers,2439025
+2023-24,Julian Strawther,G,Denver Nuggets,2431080
+2023-24,Wendell Moore Jr.,F,Minnesota Timberwolves,2421720
+2023-24,Kobe Brown,G,LA Clippers,2413320
+2023-24,PJ Dozier,G,Minnesota Timberwolves,2413304
+2023-24,Luke Kornet,C,Boston Celtics,2413304
+2023-24,John Konchar,G,Memphis Grizzlies,2400000
+2023-24,Quentin Grimes,G,Detroit Pistons,2385720
+2023-24,Keita Bates-Diop,SF,Brooklyn Nets,2364614
+2023-24,Nikola Jovic,F,Miami Heat,2352000
+2023-24,Yuta Watanabe,SF,Memphis Grizzlies,2346614
+2023-24,Drew Eubanks,F,Phoenix Suns,2346614
+2023-24,Patrick Baldwin Jr.,G,Washington Wizards,2337720
+2023-24,Jordan McLaughlin,G,Minnesota Timberwolves,2320000
+2023-24,Bones Hyland,G,LA Clippers,2306400
+2023-24,Peyton Watson,G,Denver Nuggets,2303520
+2023-24,Cam Thomas,G,Brooklyn Nets,2240160
+2023-24,Vlatko Cancar,SF,Denver Nuggets,2234359
+2023-24,Vince Williams Jr.,G,Memphis Grizzlies,2232308
+2023-24,Jaden Springer,G,Boston Celtics,2226240
+2023-24,Day'Ron Sharpe,C,Brooklyn Nets,2210040
+2023-24,Jeremiah Robinson-Earl,F,New Orleans Pelicans,2196970
+2023-24,Santi Aldama,F,Memphis Grizzlies,2194200
+2023-24,Jaxson Hayes,C,Los Angeles Lakers,2165000
+2023-24,Cam Reddish,SF,Los Angeles Lakers,2165000
+2023-24,Oshae Brissett,SF,Boston Celtics,2165000
+2023-24,Andrew Nembhard,G,Indiana Pacers,2131905
+2023-24,Kobi Simmons,G,Toronto Raptors,2066585
+2023-24,Luka Samanic,F,Utah Jazz,2066585
+2023-24,Isaiah Roby,PF,Ulm Ulm,2066585
+2023-24,Goga Bitadze,C,Orlando Magic,2062585
+2023-24,Tristan Thompson,C,Cleveland Cavaliers,2019796
+2023-24,Sandro Mamukelashvili,F,San Antonio Spurs,2019760
+2023-24,Alex Len,C,Sacramento Kings,2019760
+2023-24,Montrezl Harrell,C,Philadelphia 76ers,2019760
+2023-24,Malik Beasley,SG,Milwaukee Bucks,2019760
+2023-24,Jae Crowder,PF,Milwaukee Bucks,2019760
+2023-24,Frank Ntilikina,PG,Charlotte Hornets,2019706
+2023-24,Ish Smith,PG,Charlotte Hornets,2019706
+2023-24,Colby Jones,G,Sacramento Kings,2019706
+2023-24,Nerlens Noel,C,Sacramento Kings,2019706
+2023-24,JaVale McGee,C,Sacramento Kings,2019706
+2023-24,Robin Lopez,C,Milwaukee Bucks,2019706
+2023-24,Dalano Banton,F,Portland Trail Blazers,2019706
+2023-24,Moses Brown,C,Portland Trail Blazers,2019706
+2023-24,Bol Bol,C,Phoenix Suns,2019706
+2023-24,Mo Bamba,C,Philadelphia 76ers,2019706
+2023-24,Kelly Oubre Jr.,G,Philadelphia 76ers,2019706
+2023-24,Danny Green,F,Philadelphia 76ers,2019706
+2023-24,Trendon Watford,F,Brooklyn Nets,2019706
+2023-24,Lonnie Walker IV,G,Brooklyn Nets,2019706
+2023-24,Dennis Smith Jr.,G,Brooklyn Nets,2019706
+2023-24,Thanasis Antetokounmpo,F,Milwaukee Bucks,2019706
+2023-24,Patrick Beverley,PG,Milwaukee Bucks,2019706
+2023-24,Cory Joseph,PG,Golden State Warriors,2019706
+2023-24,Aaron Holiday,G,Houston Rockets,2019706
+2023-24,Reggie Bullock Jr.,SF,Houston Rockets,2019706
+2023-24,Boban Marjanovic,C,Houston Rockets,2019706
+2023-24,Dario Saric,F,Golden State Warriors,2019706
+2023-24,Chimezie Metu,PF,Detroit Pistons,2019706
+2023-24,Ryan Arcidiacono,G,New York Knicks,2019706
+2023-24,Jalen Pickett,G,Denver Nuggets,2019706
+2023-24,Justin Holiday,F,Denver Nuggets,2019706
+2023-24,DeAndre Jordan,C,Denver Nuggets,2019706
+2023-24,Derrick Jones Jr.,F,Dallas Mavericks,2019706
+2023-24,Markieff Morris,PF,Dallas Mavericks,2019706
+2023-24,Terry Taylor,F,Chicago Bulls,2019706
+2023-24,Cody Zeller,C,New Orleans Pelicans,2019706
+2023-24,Svi Mykhailiuk,G,Boston Celtics,2019706
+2023-24,Wesley Matthews,SG,Atlanta Hawks,2019706
+2023-24,Jaylin Williams,F,Oklahoma City Thunder,2000000
+2023-24,Caleb Houstan,F,Orlando Magic,2000000
+2023-24,Garrison Mathews,G,Atlanta Hawks,2000000
+2023-24,Anthony Gill,F,Washington Wizards,1997239
+2023-24,R.J. Hampton,G,Miami Heat,1997238
+2023-24,Isaiah Joe,G,Oklahoma City Thunder,1997238
+2023-24,Sam Merrill,G,Cleveland Cavaliers,1997238
+2023-24,GG Jackson,F,Memphis Grizzlies,1991428
+2023-24,Duop Reath,C,Portland Trail Blazers,1951220
+2023-24,Lamar Stevens,F,Memphis Grizzlies,1930681
+2023-24,KJ Martin,F,Philadelphia 76ers,1930681
+2023-24,KJ Martin,F,LA Clippers,1930681
+2023-24,Naji Marshall,F,New Orleans Pelicans,1930681
+2023-24,Xavier Tillman,F,Boston Celtics,1930681
+2023-24,Kessler Edwards,F,Sacramento Kings,1927896
+2023-24,Jericho Sims,C,New York Knicks,1927896
+2023-24,Joe Wieskamp,SF,Dallas Mavericks,1927896
+2023-24,Sam Hauser,F,Boston Celtics,1927896
+2023-24,Carlik Jones,G,Chicago Bulls,1922896
+2023-24,Haywood Highsmith,F,Miami Heat,1902137
+2023-24,Kevin Knox II,F,Detroit Pistons,1845593
+2023-24,JT Thor,F,Charlotte Hornets,1836096
+2023-24,Isaiah Todd,PF,Memphis Grizzlies,1836096
+2023-24,Isaiah Livers,F,Detroit Pistons,1836096
+2023-24,Aaron Wiggins,G,Oklahoma City Thunder,1836096
+2023-24,Miles McBride,G,New York Knicks,1836096
+2023-24,Brandon Boston Jr.,G,LA Clippers,1836096
+2023-24,Marko Simonovic,C,Chicago Bulls,1836096
+2023-24,Jose Alvarado,G,New Orleans Pelicans,1836096
+2023-24,Jack White,F,Memphis Grizzlies,1801769
+2023-24,AJ Green,G,Milwaukee Bucks,1801769
+2023-24,Orlando Robinson,C,Miami Heat,1801769
+2023-24,Dru Smith,G,Miami Heat,1801769
+2023-24,E.J. Liddell,F,New Orleans Pelicans,1801769
+2023-24,Leonard Miller,F,Minnesota Timberwolves,1800000
+2023-24,Joshua Primo,G,LA Clippers,1764341
+2023-24,Daniel Theis,C,LA Clippers,1741126
+2023-24,Bryce McGowens,G,Charlotte Hornets,1719865
+2023-24,Xavier Cooks,G,Washington Wizards,1719864
+2023-24,Jabari Walker,F,Portland Trail Blazers,1719864
+2023-24,Josh Minott,F,Minnesota Timberwolves,1719864
+2023-24,Tyrese Martin,G,Philadelphia 76ers,1719864
+2023-24,Max Christie,G,Los Angeles Lakers,1719864
+2023-24,Jaden Hardy,G,Dallas Mavericks,1719864
+2023-24,Julian Phillips,F,Chicago Bulls,1600000
+2023-24,Spencer Dinwiddie,PG,Los Angeles Lakers,1554654
+2023-24,Craig Porter Jr.,G,Cleveland Cavaliers,1500000
+2023-24,Sidy Cissoko,G,San Antonio Spurs,1119563
+2023-24,Filip Petrusev,PF,Sacramento Kings,1119563
+2023-24,Rayan Rupert,G,Portland Trail Blazers,1119563
+2023-24,Toumani Camara,F,Portland Trail Blazers,1119563
+2023-24,Chris Livingston,F,Milwaukee Bucks,1119563
+2023-24,Andre Jackson Jr.,G,Milwaukee Bucks,1119563
+2023-24,Maxwell Lewis,F,Los Angeles Lakers,1119563
+2023-24,Trayce Jackson-Davis,F,Golden State Warriors,1119563
+2023-24,Hunter Tyson,F,Denver Nuggets,1119563
+2023-24,Jordan Walsh,G,Boston Celtics,1119563
+2023-24,Mouhamed Gueye,F,Atlanta Hawks,1119563
+2023-24,Kendall Brown,G,Indiana Pacers,1100000
+2023-24,Gui Santos,F,Golden State Warriors,1029483
+2023-24,A.J. Lawson,G,Dallas Mavericks,1000000
+2023-24,Eugene Omoruyi,F,Washington Wizards,900000
+2023-24,Jalen Wilson,F,Brooklyn Nets,850000
+2023-24,James Johnson,F,Indiana Pacers,777703
+2023-24,Lindy Waters III,F,Oklahoma City Thunder,766095
+2023-24,Bismack Biyombo,C,Oklahoma City Thunder,754488
+2023-24,Keon Ellis,G,Sacramento Kings,683430
+2023-24,Danilo Gallinari,PF,Milwaukee Bucks,661628
+2023-24,Delon Wright,G,Miami Heat,661628
+2023-24,Thaddeus Young,F,Phoenix Suns,638413
+2023-24,Aleksej Pokusevski,F,Charlotte Hornets,565176
+2023-24,Trent Forrest,G,Atlanta Hawks,553151
+2023-24,Shake Milton,SG,New York Knicks,552938
+2023-24,Lester Quinones,G,Golden State Warriors,548815
+2023-24,Stanley Umude,G,Detroit Pistons,538460
+2023-24,Kenneth Lofton Jr.,F,Utah Jazz,500000
+2023-24,Darius Bazley,F,Utah Jazz,500000
+2023-24,Patty Mills,PG,Miami Heat,475908
+2023-24,Dominick Barlow,F,San Antonio Spurs,455620
+2023-24,Taj Gibson,F,Detroit Pistons,348225
+2023-24,Onuralp Bitim,SF,Chicago Bulls,334582
+2023-24,Javon Freeman-Liberty,G,Toronto Raptors,289542
+2024-25,Stephen Curry,G,Golden State Warriors,55761216
+2024-25,Joel Embiid,C,Philadelphia 76ers,51415938
+2024-25,Nikola Jokic,C,Denver Nuggets,51415938
+2024-25,Kevin Durant,F,Phoenix Suns,51179021
+2024-25,Bradley Beal,G,Phoenix Suns,50203930
+2024-25,Kawhi Leonard,F,LA Clippers,49350000
+2024-25,Devin Booker,G,Phoenix Suns,49205800
+2024-25,Paul George,F,Philadelphia 76ers,49205800
+2024-25,Karl-Anthony Towns,C,New York Knicks,49205800
+2024-25,Jaylen Brown,G,Boston Celtics,49205800
+2024-25,Jimmy Butler III,F,Golden State Warriors,48798677
+2024-25,Giannis Antetokounmpo,F,Milwaukee Bucks,48787676
+2024-25,Damian Lillard,G,Milwaukee Bucks,48787676
+2024-25,LeBron James,F,Los Angeles Lakers,48728845
+2024-25,Zach LaVine,G,Sacramento Kings,44531940
+2024-25,Rudy Gobert,C,Minnesota Timberwolves,43827587
+2024-25,Anthony Davis,F,Dallas Mavericks,43219440
+2024-25,Luka Doncic,G,Los Angeles Lakers,43031940
+2024-25,Trae Young,G,Atlanta Hawks,43031940
+2024-25,Fred VanVleet,G,Houston Rockets,42846615
+2024-25,Lauri Markkanen,F,Utah Jazz,42176400
+2024-25,Anthony Edwards,G,Minnesota Timberwolves,42176400
+2024-25,Tyrese Haliburton,G,Indiana Pacers,42176000
+2024-25,Pascal Siakam,F,Indiana Pacers,42176000
+2024-25,Kyrie Irving,G,Dallas Mavericks,41000000
+2024-25,Domantas Sabonis,F,Sacramento Kings,40500000
+2024-25,Ja Morant,G,Memphis Grizzlies,36725670
+2024-25,Darius Garland,G,Cleveland Cavaliers,36725670
+2024-25,Zion Williamson,F,New Orleans Pelicans,36725670
+2024-25,OG Anunoby,F,New York Knicks,36637931
+2024-25,Brandon Ingram,F,New Orleans Pelicans,36016200
+2024-25,Jamal Murray,G,Denver Nuggets,36016200
+2024-25,Shai Gilgeous-Alexander,G,Oklahoma City Thunder,35859950
+2024-25,Michael Porter Jr.,F,Denver Nuggets,35859950
+2024-25,Donovan Mitchell,G,Cleveland Cavaliers,35410310
+2024-25,LaMelo Ball,G,Charlotte Hornets,35147000
+2024-25,Tyrese Maxey,G,Philadelphia 76ers,35147000
+2024-25,De'Aaron Fox,G,San Antonio Spurs,34848340
+2024-25,Bam Adebayo,C,Miami Heat,34848340
+2024-25,Jayson Tatum,F,Boston Celtics,34848340
+2024-25,Desmond Bane,G,Memphis Grizzlies,34005250
+2024-25,Deandre Ayton,C,Portland Trail Blazers,34005126
+2024-25,James Harden,G,LA Clippers,33653846
+2024-25,CJ McCollum,G,New Orleans Pelicans,33333333
+2024-25,Julius Randle,F,Minnesota Timberwolves,33073920
+2024-25,Immanuel Quickley,G,Toronto Raptors,32500000
+2024-25,Khris Middleton,F,Washington Wizards,31666676
+2024-25,Isaiah Hartenstein,C,Oklahoma City Thunder,30000000
+2024-25,Jrue Holiday,G,Boston Celtics,30000000
+2024-25,Jerami Grant,F,Portland Trail Blazers,29793104
+2024-25,Jordan Poole,G,Washington Wizards,29651786
+2024-25,Dejounte Murray,G,New Orleans Pelicans,29535801
+2024-25,Devin Vassell,G,San Antonio Spurs,29347826
+2024-25,Kristaps Porzingis,C,Boston Celtics,29268293
+2024-25,Tyler Herro,G,Miami Heat,29000000
+2024-25,Nic Claxton,C,Brooklyn Nets,27556817
+2024-25,Miles Bridges,F,Charlotte Hornets,27173913
+2024-25,John Collins,F,Utah Jazz,26580000
+2024-25,Andrew Wiggins,F,Miami Heat,26276786
+2024-25,Anfernee Simons,G,Portland Trail Blazers,25892857
+2024-25,RJ Barrett,F,Toronto Raptors,25794643
+2024-25,Tobias Harris,F,Detroit Pistons,25365854
+2024-25,Jaren Jackson Jr.,F,Memphis Grizzlies,25257798
+2024-25,Jonathan Isaac,F,Orlando Magic,25000000
+2024-25,Jalen Brunson,G,New York Knicks,24960001
+2024-25,Terry Rozier,G,Miami Heat,24924126
+2024-25,Draymond Green,F,Golden State Warriors,24107143
+2024-25,DeMar DeRozan,G,Sacramento Kings,23400000
+2024-25,Mikal Bridges,G,New York Knicks,23300000
+2024-25,Jaden McDaniels,F,Minnesota Timberwolves,23017242
+2024-25,Brook Lopez,C,Milwaukee Bucks,23000000
+2024-25,Bruce Brown,G,New Orleans Pelicans,23000000
+2024-25,Aaron Gordon,F,Denver Nuggets,22841455
+2024-25,Kentavious Caldwell-Pope,G,Orlando Magic,22757000
+2024-25,Malcolm Brogdon,G,Washington Wizards,22500000
+2024-25,Cameron Johnson,F,Brooklyn Nets,22500000
+2024-25,Kyle Kuzma,F,Milwaukee Bucks,22410605
+2024-25,Clint Capela,C,Atlanta Hawks,22265280
+2024-25,Dillon Brooks,F,Houston Rockets,22255493
+2024-25,De'Andre Hunter,F,Cleveland Cavaliers,21696429
+2024-25,Lonzo Ball,G,Chicago Bulls,21395348
+2024-25,Marcus Smart,G,Washington Wizards,20210285
+2024-25,Derrick White,G,Boston Celtics,20017429
+2024-25,Jarrett Allen,C,Cleveland Cavaliers,20000000
+2024-25,Nikola Vucevic,C,Chicago Bulls,20000000
+2024-25,Myles Turner,C,Indiana Pacers,19928500
+2024-25,Jakob Poeltl,C,Toronto Raptors,19500000
+2024-25,Duncan Robinson,F,Miami Heat,19406000
+2024-25,Norman Powell,G,LA Clippers,19241379
+2024-25,Bojan Bogdanovic,SF,Brooklyn Nets,19032850
+2024-25,Keldon Johnson,F,San Antonio Spurs,19000000
+2024-25,D'Angelo Russell,G,Brooklyn Nets,18692307
+2024-25,Patrick Williams,F,Chicago Bulls,18500000
+2024-25,Collin Sexton,G,Utah Jazz,18350000
+2024-25,Josh Hart,G,New York Knicks,18144000
+2024-25,Jusuf Nurkic,C,Charlotte Hornets,18125000
+2024-25,Harrison Barnes,F,San Antonio Spurs,18000000
+2024-25,Malik Monk,G,Sacramento Kings,17405202
+2024-25,Bogdan Bogdanovic,G,LA Clippers,17260000
+2024-25,Rui Hachimura,F,Los Angeles Lakers,17000000
+2024-25,Kevin Huerter,G,Chicago Bulls,16830357
+2024-25,Zach Collins,F,Chicago Bulls,16741200
+2024-25,Caris LeVert,G,Atlanta Hawks,16615384
+2024-25,Luguentz Dort,G,Oklahoma City Thunder,16500000
+2024-25,Tim Hardaway Jr.,G,Detroit Pistons,16193183
+2024-25,Davis Bertans,SF,Charlotte Hornets,16000000
+2024-25,Klay Thompson,G,Dallas Mavericks,15873016
+2024-25,Deni Avdija,F,Portland Trail Blazers,15625000
+2024-25,Grayson Allen,G,Phoenix Suns,15625000
+2024-25,P.J. Washington,F,Dallas Mavericks,15500000
+2024-25,Max Strus,G,Cleveland Cavaliers,15212068
+2024-25,Isaiah Stewart,C,Detroit Pistons,15000000
+2024-25,Dorian Finney-Smith,F,Los Angeles Lakers,14924168
+2024-25,Mitchell Robinson,C,New York Knicks,14318182
+2024-25,Jordan Clarkson,G,Utah Jazz,14092577
+2024-25,Onyeka Okongwu,F,Atlanta Hawks,14000000
+2024-25,Naz Reid,C,Minnesota Timberwolves,13986432
+2024-25,Cade Cunningham,G,Detroit Pistons,13940658
+2024-25,Daniel Gafford,F,Dallas Mavericks,13394160
+2024-25,Grant Williams,F,Charlotte Hornets,13025250
+2024-25,Dennis Schroder,G,Detroit Pistons,13025250
+2024-25,Isaiah Joe,G,Oklahoma City Thunder,12991650
+2024-25,Austin Reaves,G,Los Angeles Lakers,12976362
+2024-25,Herbert Jones,F,New Orleans Pelicans,12976362
+2024-25,Obi Toppin,F,Indiana Pacers,12946429
+2024-25,Cole Anthony,G,Orlando Magic,12900000
+2024-25,De'Anthony Melton,G,Golden State Warriors,12822000
+2024-25,Kelly Olynyk,F,New Orleans Pelicans,12804878
+2024-25,Victor Wembanyama,F,San Antonio Spurs,12768960
+2024-25,Josh Green,G,Charlotte Hornets,12654321
+2024-25,Devonte' Graham,PG,Portland Trail Blazers,12650000
+2024-25,Richaun Holmes,F,Washington Wizards,12648321
+2024-25,Steven Adams,C,Houston Rockets,12600000
+2024-25,Bobby Portis,F,Milwaukee Bucks,12578286
+2024-25,Zaccharie Risacher,F,Atlanta Hawks,12569040
+2024-25,Marvin Bagley III,F,Memphis Grizzlies,12500000
+2024-25,Brandon Clarke,F,Memphis Grizzlies,12500000
+2024-25,Jalen Green,G,Houston Rockets,12483048
+2024-25,Robert Williams III,C,Portland Trail Blazers,12428571
+2024-25,Paolo Banchero,F,Orlando Magic,12160800
+2024-25,Coby White,G,Chicago Bulls,12000000
+2024-25,Wendell Carter Jr.,C,Orlando Magic,11950000
+2024-25,Ivica Zubac,C,LA Clippers,11743210
+2024-25,Donte DiVincenzo,G,Minnesota Timberwolves,11445000
+2024-25,Brandon Miller,F,Charlotte Hornets,11424600
+2024-25,Terance Mann,G,Atlanta Hawks,11423077
+2024-25,Alex Sarr,C,Washington Wizards,11245680
+2024-25,Evan Mobley,C,Cleveland Cavaliers,11227809
+2024-25,Larry Nance Jr.,F,Atlanta Hawks,11205000
+2024-25,Matisse Thybulle,G,Portland Trail Blazers,11025160
+2024-25,Moritz Wagner,C,Orlando Magic,11000000
+2024-25,Gabe Vincent,G,Los Angeles Lakers,11000000
+2024-25,Maxi Kleber,F,Dallas Mavericks,11000000
+2024-25,Aaron Nesmith,G,Indiana Pacers,11000000
+2024-25,Chet Holmgren,C,Oklahoma City Thunder,10880640
+2024-25,Chris Boucher,F,Toronto Raptors,10810000
+2024-25,Jarred Vanderbilt,F,Los Angeles Lakers,10714286
+2024-25,Aaron Wiggins,G,Oklahoma City Thunder,10514017
+2024-25,Chris Paul,G,San Antonio Spurs,10460000
+2024-25,Scoot Henderson,G,Portland Trail Blazers,10259160
+2024-25,Isaac Okoro,F,Cleveland Cavaliers,10185185
+2024-25,Scottie Barnes,F,Toronto Raptors,10130980
+2024-25,Reed Sheppard,G,Houston Rockets,10098960
+2024-25,Mike Conley,G,Minnesota Timberwolves,9975962
+2024-25,Jonas Valanciunas,C,Sacramento Kings,9900000
+2024-25,Alex Caruso,G,Oklahoma City Thunder,9890000
+2024-25,Royce O'Neale,F,Phoenix Suns,9821429
+2024-25,Jabari Smith Jr.,F,Houston Rockets,9770880
+2024-25,Derrick Jones Jr.,F,LA Clippers,9523810
+2024-25,Al Horford,C,Boston Celtics,9500000
+2024-25,Pat Connaughton,G,Milwaukee Bucks,9423869
+2024-25,T.J. McConnell,G,Indiana Pacers,9300000
+2024-25,Luke Kennard,G,Memphis Grizzlies,9250000
+2024-25,Amen Thompson,G,Houston Rockets,9249960
+2024-25,Jalen Suggs,G,Orlando Magic,9188385
+2024-25,Stephon Castle,G,San Antonio Spurs,9131760
+2024-25,Gary Payton II,G,Golden State Warriors,9130000
+2024-25,Tre Jones,G,Chicago Bulls,9104167
+2024-25,Goga Bitadze,C,Orlando Magic,9057971
+2024-25,Zeke Nnaji,F,Denver Nuggets,8888889
+2024-25,Keegan Murray,F,Sacramento Kings,8809560
+2024-25,Kyle Anderson,F,Miami Heat,8780488
+2024-25,Buddy Hield,G,Golden State Warriors,8780488
+2024-25,Naji Marshall,F,Dallas Mavericks,8571429
+2024-25,Jalen Smith,F,Chicago Bulls,8571429
+2024-25,Georges Niang,F,Atlanta Hawks,8500000
+2024-25,Ausar Thompson,G,Detroit Pistons,8376000
+2024-25,Josh Giddey,G,Chicago Bulls,8352367
+2024-25,Josh Okogie,G,Charlotte Hornets,8250000
+2024-25,Ronald Holland II,F,Detroit Pistons,8245320
+2024-25,Caleb Martin,F,Dallas Mavericks,8149001
+2024-25,Cody Martin,SF,Phoenix Suns,8120000
+2024-25,Trey Lyles,F,Sacramento Kings,8000000
+2024-25,Jock Landale,C,Houston Rockets,8000000
+2024-25,Jeff Green,F,Houston Rockets,8000000
+2024-25,Kevon Looney,F,Golden State Warriors,8000000
+2024-25,Kelly Oubre Jr.,G,Philadelphia 76ers,7983000
+2024-25,Jaden Ivey,G,Detroit Pistons,7977240
+2024-25,KJ Martin,F,Utah Jazz,7975000
+2024-25,Vasilije Micic,G,Phoenix Suns,7723000
+2024-25,Simone Fontecchio,F,Detroit Pistons,7692308
+2024-25,Jonathan Kuminga,F,Golden State Warriors,7636154
+2024-25,Anthony Black,G,Orlando Magic,7607760
+2024-25,Jae'Sean Tate,F,Houston Rockets,7565217
+2024-25,Tidjane Salaun,F,Charlotte Hornets,7488720
+2024-25,Bennedict Mathurin,G,Indiana Pacers,7245720
+2024-25,Max Christie,G,Dallas Mavericks,7142857
+2024-25,Franz Wagner,F,Orlando Magic,7007092
+2024-25,Ayo Dosunmu,G,Chicago Bulls,7000000
+2024-25,Bilal Coulibaly,G,Washington Wizards,6945240
+2024-25,Nassir Little,SF,Miami Heat,6750000
+2024-25,Gary Harris,G,Orlando Magic,6730769
+2024-25,Payton Pritchard,G,Boston Celtics,6696429
+2024-25,Kenrich Williams,G,Oklahoma City Thunder,6669000
+2024-25,Sasha Vezenkov,F,Toronto Raptors,6658536
+2024-25,Shaedon Sharpe,G,Portland Trail Blazers,6614160
+2024-25,Donovan Clingan,C,Portland Trail Blazers,6586440
+2024-25,Jevon Carter,G,Chicago Bulls,6500000
+2024-25,Davion Mitchell,G,Miami Heat,6451230
+2024-25,Saddiq Bey,F,New Orleans Pelicans,6440678
+2024-25,Jarace Walker,F,Indiana Pacers,6362520
+2024-25,Rob Dillingham,G,Minnesota Timberwolves,6262920
+2024-25,Dean Wade,F,Cleveland Cavaliers,6166667
+2024-25,John Konchar,G,Memphis Grizzlies,6165000
+2024-25,Ziaire Williams,F,Brooklyn Nets,6133005
+2024-25,Dyson Daniels,G,Atlanta Hawks,6059520
+2024-25,Precious Achiuwa,F,New York Knicks,6000000
+2024-25,Malik Beasley,SG,Detroit Pistons,6000000
+2024-25,Chris Duarte,SG,Chicago Bulls,5893768
+2024-25,Taylor Hendricks,F,Utah Jazz,5848680
+2024-25,Moses Moody,G,Golden State Warriors,5803269
+2024-25,Zach Edey,C,Memphis Grizzlies,5756880
+2024-25,Corey Kispert,F,Washington Wizards,5705888
+2024-25,Jeremy Sochan,F,San Antonio Spurs,5570040
+2024-25,Cason Wallace,G,Oklahoma City Thunder,5555880
+2024-25,Cody Williams,F,Utah Jazz,5485080
+2024-25,Alperen Sengun,C,Houston Rockets,5424654
+2024-25,Johnny Davis,G,Washington Wizards,5291160
+2024-25,Jett Howard,G,Orlando Magic,5278320
+2024-25,Haywood Highsmith,F,Miami Heat,5200000
+2024-25,Matas Buzelis,F,Chicago Bulls,5195520
+2024-25,Kris Dunn,G,LA Clippers,5168000
+2024-25,Dario Saric,F,Denver Nuggets,5168000
+2024-25,Trey Murphy III,F,New Orleans Pelicans,5159855
+2024-25,Ousmane Dieng,F,Oklahoma City Thunder,5027040
+2024-25,Dereck Lively II,C,Dallas Mavericks,5014560
+2024-25,Nick Richards,C,Phoenix Suns,5000000
+2024-25,Andre Drummond,C,Philadelphia 76ers,5000000
+2024-25,Drew Eubanks,F,LA Clippers,5000000
+2024-25,Nikola Topic,G,Oklahoma City Thunder,4935960
+2024-25,Tre Mann,G,Charlotte Hornets,4908189
+2024-25,Jalen Williams,G,Oklahoma City Thunder,4775760
+2024-25,Gradey Dick,G,Toronto Raptors,4763760
+2024-25,Jalen McDaniels,F,Washington Wizards,4741800
+2024-25,Miles McBride,G,New York Knicks,4710144
+2024-25,Devin Carter,G,Sacramento Kings,4702800
+2024-25,Nicolas Batum,F,LA Clippers,4668000
+2024-25,Aaron Holiday,G,Houston Rockets,4668000
+2024-25,Jalen Duren,C,Detroit Pistons,4536840
+2024-25,Jordan Hawkins,G,New Orleans Pelicans,4525680
+2024-25,Jalen Johnson,F,Atlanta Hawks,4510905
+2024-25,Bub Carrington,G,Washington Wizards,4454880
+2024-25,Isaiah Jackson,F,Indiana Pacers,4435381
+2024-25,Nickeil Alexander-Walker,G,Minnesota Timberwolves,4312500
+2024-25,Ochai Agbaji,G,Toronto Raptors,4310280
+2024-25,Kobe Bufkin,G,Atlanta Hawks,4299000
+2024-25,Quentin Grimes,G,Philadelphia 76ers,4296615
+2024-25,Kel'el Ware,C,Miami Heat,4231800
+2024-25,Bones Hyland,G,Minnesota Timberwolves,4158439
+2024-25,Mark Williams,C,Charlotte Hornets,4094280
+2024-25,Keyonte George,G,Utah Jazz,4084200
+2024-25,Cam Thomas,G,Brooklyn Nets,4041249
+2024-25,Jared McCain,G,Philadelphia 76ers,4032240
+2024-25,Dwight Powell,F,Dallas Mavericks,4000000
+2024-25,Day'Ron Sharpe,C,Brooklyn Nets,3989122
+2024-25,Santi Aldama,F,Memphis Grizzlies,3960531
+2024-25,Amir Coffey,G,LA Clippers,3938271
+2024-25,AJ Griffin,F,Houston Rockets,3889920
+2024-25,Jalen Hood-Schifino,G,Philadelphia 76ers,3879840
+2024-25,Kevin Love,F,Miami Heat,3850000
+2024-25,Dalton Knecht,F,Los Angeles Lakers,3819120
+2024-25,Tari Eason,F,Houston Rockets,3695160
+2024-25,Jaime Jaquez Jr.,F,Miami Heat,3685800
+2024-25,Tristan da Silva,F,Orlando Magic,3628440
+2024-25,Ja'Kobe Walter,G,Toronto Raptors,3565000
+2024-25,Brandin Podziemski,G,Golden State Warriors,3519960
+2024-25,Dalen Terry,G,Chicago Bulls,3510480
+2024-25,Svi Mykhailiuk,G,Utah Jazz,3500000
+2024-25,Cody Zeller,C,Houston Rockets,3500000
+2024-25,Cam Whitmore,F,Houston Rockets,3379080
+2024-25,Derrick Rose,PG,Memphis Grizzlies,3356271
+2024-25,Jake LaRavia,F,Sacramento Kings,3352680
+2024-25,Jaylon Tyson,G,Cleveland Cavaliers,3326160
+2024-25,Eric Gordon,G,Philadelphia 76ers,3303771
+2024-25,Cory Joseph,PG,Orlando Magic,3303771
+2024-25,Russell Westbrook,G,Denver Nuggets,3303771
+2024-25,Noah Clowney,F,Brooklyn Nets,3244080
+2024-25,Malaki Branham,F,San Antonio Spurs,3217920
+2024-25,Yves Missi,C,New Orleans Pelicans,3202560
+2024-25,Dante Exum,G,Dallas Mavericks,3150000
+2024-25,Dariq Whitehead,F,Brooklyn Nets,3114240
+2024-25,Christian Braun,G,Denver Nuggets,3089640
+2024-25,Johnny Juzang,G,Utah Jazz,3087519
+2024-25,DaRon Holmes II,F,Denver Nuggets,3065640
+2024-25,Josh Richardson,SG,Miami Heat,3051153
+2024-25,Christian Wood,F,Los Angeles Lakers,3036040
+2024-25,Kyle Filipowski,F,Utah Jazz,3000000
+2024-25,Ajay Mitchell,G,Oklahoma City Thunder,3000000
+2024-25,Julian Champagnie,F,San Antonio Spurs,3000000
+2024-25,Kris Murray,F,Portland Trail Blazers,2990040
+2024-25,Walker Kessler,C,Utah Jazz,2965920
+2024-25,Shake Milton,SG,Los Angeles Lakers,2875000
+2024-25,Olivier-Maxence Prosper,F,Dallas Mavericks,2869920
+2024-25,David Roddy,F,Houston Rockets,2847240
+2024-25,Torrey Craig,SF,Boston Celtics,2845342
+2024-25,Kyshawn George,F,Washington Wizards,2825520
+2024-25,AJ Johnson,G,Washington Wizards,2795294
+2024-25,Marcus Sasser,G,Detroit Pistons,2755080
+2024-25,MarJon Beauchamp,F,New York Knicks,2733720
+2024-25,Trendon Watford,F,Brooklyn Nets,2726603
+2024-25,Ben Sheppard,G,Indiana Pacers,2663880
+2024-25,Omer Yurtseven,C,Golden State Warriors,2660000
+2024-25,Keita Bates-Diop,SF,Minnesota Timberwolves,2654644
+2024-25,Blake Wesley,G,San Antonio Spurs,2624280
+2024-25,Dillon Jones,F,Oklahoma City Thunder,2622360
+2024-25,Nick Smith Jr.,G,Charlotte Hornets,2587200
+2024-25,Brice Sensabaugh,F,Utah Jazz,2571480
+2024-25,Ty Jerome,G,Cleveland Cavaliers,2560975
+2024-25,Julian Strawther,G,Denver Nuggets,2552520
+2024-25,Terrence Shannon Jr.,G,Minnesota Timberwolves,2546640
+2024-25,Ryan Dunn,F,Phoenix Suns,2538240
+2024-25,Wendell Moore Jr.,F,Charlotte Hornets,2537040
+2024-25,Kobe Brown,G,LA Clippers,2533920
+2024-25,Isaiah Collier,G,Utah Jazz,2520120
+2024-25,Baylor Scheierman,G,Boston Celtics,2494320
+2024-25,Nikola Jovic,F,Miami Heat,2464200
+2024-25,Darius Bazley,F,Utah Jazz,2463946
+2024-25,Jaxson Hayes,C,Los Angeles Lakers,2463946
+2024-25,Cam Reddish,SF,Los Angeles Lakers,2463946
+2024-25,Patrick Baldwin Jr.,G,LA Clippers,2448840
+2024-25,DaQuan Jeffries,G,Charlotte Hornets,2425204
+2024-25,Tristan Vukcevic,F,Washington Wizards,2424892
+2024-25,Peyton Watson,G,Denver Nuggets,2413560
+2024-25,Aleksej Pokusevski,F,Charlotte Hornets,2273252
+2024-25,Mamadi Diakite,F,Phoenix Suns,2273252
+2024-25,Charlie Brown Jr.,G,Memphis Grizzlies,2237692
+2024-25,James Wiseman,C,Indiana Pacers,2237691
+2024-25,Anthony Gill,F,Washington Wizards,2237691
+2024-25,Kevin Porter Jr.,G,Milwaukee Bucks,2237691
+2024-25,Xavier Tillman,F,Boston Celtics,2237691
+2024-25,Garrison Mathews,G,Atlanta Hawks,2230253
+2024-25,Eugene Omoruyi,F,Toronto Raptors,2196970
+2024-25,Dalano Banton,F,Portland Trail Blazers,2196970
+2024-25,Jeff Dowtin Jr.,G,Philadelphia 76ers,2196970
+2024-25,Lindy Waters III,F,Detroit Pistons,2196970
+2024-25,Kai Jones,PF,Dallas Mavericks,2196970
+2024-25,Jeremiah Robinson-Earl,F,New Orleans Pelicans,2196970
+2024-25,Sam Merrill,G,Cleveland Cavaliers,2164993
+2024-25,Duane Washington Jr.,PG,Charlotte Hornets,2162607
+2024-25,Keon Johnson,G,Brooklyn Nets,2162606
+2024-25,Luka Garza,C,Minnesota Timberwolves,2162606
+2024-25,Neemias Queta,C,Boston Celtics,2162606
+2024-25,Vit Krejci,G,Atlanta Hawks,2162606
+2024-25,Vince Williams Jr.,G,Memphis Grizzlies,2120693
+2024-25,A.J. Lawson,G,Toronto Raptors,2120693
+2024-25,Colby Jones,G,Washington Wizards,2120693
+2024-25,Keon Ellis,G,Sacramento Kings,2120693
+2024-25,Kendall Brown,G,San Antonio Spurs,2120693
+2024-25,AJ Green,G,Milwaukee Bucks,2120693
+2024-25,Stanley Umude,G,Milwaukee Bucks,2120693
+2024-25,E.J. Liddell,F,Chicago Bulls,2120693
+2024-25,Jericho Sims,C,Milwaukee Bucks,2092344
+2024-25,Sam Hauser,F,Boston Celtics,2092344
+2024-25,Jay Huff,C,Memphis Grizzlies,2088033
+2024-25,Seth Curry,G,Charlotte Hornets,2087519
+2024-25,Taj Gibson,F,Charlotte Hornets,2087519
+2024-25,Scotty Pippen Jr.,G,Memphis Grizzlies,2087519
+2024-25,Bruno Fernando,F,Toronto Raptors,2087519
+2024-25,Garrett Temple,G,Toronto Raptors,2087519
+2024-25,Reggie Jackson,PG,Philadelphia 76ers,2087519
+2024-25,Daniel Theis,C,New Orleans Pelicans,2087519
+2024-25,Charles Bassey,C,San Antonio Spurs,2087519
+2024-25,Sandro Mamukelashvili,F,San Antonio Spurs,2087519
+2024-25,Jordan McLaughlin,G,San Antonio Spurs,2087519
+2024-25,Doug McDermott,F,Sacramento Kings,2087519
+2024-25,Bol Bol,C,Phoenix Suns,2087519
+2024-25,Tyus Jones,G,Phoenix Suns,2087519
+2024-25,Monte Morris,PG,Phoenix Suns,2087519
+2024-25,Damion Lee,SG,Phoenix Suns,2087519
+2024-25,Mason Plumlee,C,Phoenix Suns,2087519
+2024-25,Guerschon Yabusele,F,Philadelphia 76ers,2087519
+2024-25,Kyle Lowry,G,Philadelphia 76ers,2087519
+2024-25,Tyler Kolek,G,New York Knicks,2087519
+2024-25,Delon Wright,G,New York Knicks,2087519
+2024-25,Cameron Payne,PG,New York Knicks,2087519
+2024-25,PJ Dozier,G,Minnesota Timberwolves,2087519
+2024-25,Joe Ingles,F,Minnesota Timberwolves,2087519
+2024-25,Gary Trent Jr.,G,Milwaukee Bucks,2087519
+2024-25,Taurean Prince,F,Milwaukee Bucks,2087519
+2024-25,Alec Burks,SG,Miami Heat,2087519
+2024-25,Markieff Morris,PF,Los Angeles Lakers,2087519
+2024-25,Patty Mills,PG,LA Clippers,2087519
+2024-25,Thomas Bryant,C,Indiana Pacers,2087519
+2024-25,James Johnson,F,Indiana Pacers,2087519
+2024-25,Vlatko Cancar,SF,Denver Nuggets,2087519
+2024-25,DeAndre Jordan,C,Denver Nuggets,2087519
+2024-25,Spencer Dinwiddie,PG,Dallas Mavericks,2087519
+2024-25,Tristan Thompson,C,Cleveland Cavaliers,2087519
+2024-25,Talen Horton-Tucker,SF,Chicago Bulls,2087519
+2024-25,Mo Bamba,C,New Orleans Pelicans,2087519
+2024-25,Luke Kornet,C,Boston Celtics,2087519
+2024-25,Duop Reath,C,Portland Trail Blazers,2048780
+2024-25,Jaylin Williams,F,Oklahoma City Thunder,2019699
+2024-25,Bryce McGowens,G,Portland Trail Blazers,2019699
+2024-25,Jabari Walker,F,Portland Trail Blazers,2019699
+2024-25,Josh Minott,F,Minnesota Timberwolves,2019699
+2024-25,Andrew Nembhard,G,Indiana Pacers,2019699
+2024-25,Jaden Hardy,G,Dallas Mavericks,2019699
+2024-25,Caleb Houstan,F,Orlando Magic,2019693
+2024-25,JT Thor,F,Washington Wizards,1988598
+2024-25,Jose Alvarado,G,New Orleans Pelicans,1988598
+2024-25,Matt Ryan,F,New York Knicks,1919558
+2024-25,Mouhamed Gueye,F,Atlanta Hawks,1891858
+2024-25,GG Jackson,F,Memphis Grizzlies,1891857
+2024-25,Javon Freeman-Liberty,G,Toronto Raptors,1891857
+2024-25,Rayan Rupert,G,Portland Trail Blazers,1891857
+2024-25,Sidy Cissoko,G,Portland Trail Blazers,1891857
+2024-25,Toumani Camara,F,Portland Trail Blazers,1891857
+2024-25,Ricky Council IV,G,Philadelphia 76ers,1891857
+2024-25,Maxwell Lewis,F,Brooklyn Nets,1891857
+2024-25,Jalen Wilson,F,Brooklyn Nets,1891857
+2024-25,Leonard Miller,F,Minnesota Timberwolves,1891857
+2024-25,Chris Livingston,F,Milwaukee Bucks,1891857
+2024-25,Andre Jackson Jr.,G,Milwaukee Bucks,1891857
+2024-25,Gui Santos,F,Golden State Warriors,1891857
+2024-25,Trayce Jackson-Davis,F,Golden State Warriors,1891857
+2024-25,Jalen Pickett,G,Denver Nuggets,1891857
+2024-25,Hunter Tyson,F,Denver Nuggets,1891857
+2024-25,Craig Porter Jr.,G,Cleveland Cavaliers,1891857
+2024-25,Julian Phillips,F,Chicago Bulls,1891857
+2024-25,Onuralp Bitim,SF,Chicago Bulls,1891857
+2024-25,Jordan Walsh,G,Boston Celtics,1891857
+2024-25,Jonathan Mogbo,F,Toronto Raptors,1862265
+2024-25,Jamal Shead,G,Toronto Raptors,1862265
+2024-25,Johnny Furphy,G,Indiana Pacers,1850842
+2024-25,Pacome Dadiet,F,New York Knicks,1808080
+2024-25,Justin Champagnie,F,Washington Wizards,1800000
+2024-25,Jae Crowder,PF,Sacramento Kings,1655619
+2024-25,Paul Reed,F,Detroit Pistons,1427671
+2024-25,Karlo Matkovic,F,New Orleans Pelicans,1407153
+2024-25,Landry Shamet,G,New York Knicks,1343690
+2024-25,Bobi Klintman,F,Detroit Pistons,1257153
+2024-25,Jaylen Wells,F,Memphis Grizzlies,1157153
+2024-25,Oso Ighodaro,F,Phoenix Suns,1157153
+2024-25,Adem Bona,C,Philadelphia 76ers,1157153
+2024-25,Tyler Smith,F,Milwaukee Bucks,1157153
+2024-25,Bronny James,G,Los Angeles Lakers,1157153
+2024-25,Cam Christie,G,LA Clippers,1157153
+2024-25,Antonio Reeves,G,New Orleans Pelicans,1157153
+2024-25,Pelle Larsson,G,Miami Heat,1157143
+2024-25,Ariel Hukporti,C,New York Knicks,1064558
+2024-25,Jordan Miller,G,LA Clippers,1050000
+2024-25,Jamison Battle,F,Toronto Raptors,1000000
+2024-25,Branden Carlson,C,Oklahoma City Thunder,990895
+2024-25,Moussa Diabate,F,Charlotte Hornets,957763
+2024-25,Lonnie Walker IV,G,Philadelphia 76ers,780932
+2024-25,Ben Simmons,G,LA Clippers,755826
+2024-25,Jared Butler,G,Philadelphia 76ers,745726
+2024-25,Alex Len,C,Los Angeles Lakers,743829
+2024-25,Markelle Fultz,G,Sacramento Kings,731831
+2024-25,Keshad Johnson,F,Miami Heat,724883
+2024-25,Tyrese Martin,G,Brooklyn Nets,635853
+2024-25,Jaden Springer,G,Utah Jazz,634437
+2024-25,Javonte Green,G,Cleveland Cavaliers,599862
+2024-25,Brandon Boston Jr.,G,New Orleans Pelicans,596581
+2024-25,Nate Williams,G,Houston Rockets,515881
+2024-25,Bismack Biyombo,C,San Antonio Spurs,503884
+2024-25,Orlando Robinson,C,Toronto Raptors,491887
+2024-25,Ryan Rollins,G,Milwaukee Bucks,491887
+2024-25,Dominick Barlow,F,Atlanta Hawks,491887
+2024-25,Quinten Post,C,Golden State Warriors,438920
+2024-25,Pat Spencer,G,Golden State Warriors,438810
+2024-25,Jaylen Clark,G,Minnesota Timberwolves,429323
+2024-25,Justin Edwards,F,Philadelphia 76ers,425619
+2024-25,Lamar Stevens,F,Memphis Grizzlies,383912
+2024-25,Tony Bradley,C,Indiana Pacers,330394
+2024-25,Kevin Knox II,F,Golden State Warriors,263939
+2024-25,P.J. Tucker,PF,New York Knicks,246833
+2024-25,Jordan Goodwin,G,Los Angeles Lakers,223718
+2024-25,Isaac Jones,C,Sacramento Kings,152957
+2024-25,Drew Timme,F,Brooklyn Nets,113055
+2025-26,Stephen Curry,G,Golden State Warriors,59606817
+2025-26,Joel Embiid,C,Philadelphia 76ers,55224526
+2025-26,Nikola Jokic,C,Denver Nuggets,55224526
+2025-26,Kevin Durant,F,Houston Rockets,54708609
+2025-26,Anthony Davis,F,Dallas Mavericks,54126450
+2025-26,Karl-Anthony Towns,C,New York Knicks,54126450
+2025-26,Giannis Antetokounmpo,F,Milwaukee Bucks,54126450
+2025-26,Luka Doncic,G,Los Angeles Lakers,54126450
+2025-26,Jimmy Butler III,F,Golden State Warriors,54126450
+2025-26,Jayson Tatum,F,Boston Celtics,54126450
+2025-26,Devin Booker,G,Phoenix Suns,53142264
+2025-26,Jaylen Brown,G,Boston Celtics,53142264
+2025-26,LeBron James,F,Los Angeles Lakers,52627153
+2025-26,Paul George,F,Philadelphia 76ers,51666090
+2025-26,Kawhi Leonard,F,LA Clippers,50000000
+2025-26,Zach LaVine,G,Sacramento Kings,47499660
+2025-26,Trae Young,G,Washington Wizards,46394100
+2025-26,Lauri Markkanen,F,Utah Jazz,46394100
+2025-26,Cade Cunningham,G,Detroit Pistons,46394100
+2025-26,Jamal Murray,G,Denver Nuggets,46394100
+2025-26,Evan Mobley,C,Cleveland Cavaliers,46394100
+2025-26,Donovan Mitchell,G,Cleveland Cavaliers,46394100
+2025-26,Anthony Edwards,G,Minnesota Timberwolves,45550512
+2025-26,Tyrese Haliburton,G,Indiana Pacers,45550512
+2025-26,Pascal Siakam,F,Indiana Pacers,45550512
+2025-26,Domantas Sabonis,F,Sacramento Kings,43636000
+2025-26,OG Anunoby,F,New York Knicks,39568966
+2025-26,Ja Morant,G,Memphis Grizzlies,39446090
+2025-26,Darius Garland,G,LA Clippers,39446090
+2025-26,James Harden,G,Cleveland Cavaliers,39446090
+2025-26,Zion Williamson,F,New Orleans Pelicans,39446090
+2025-26,Scottie Barnes,F,Toronto Raptors,38661750
+2025-26,Franz Wagner,F,Orlando Magic,38661750
+2025-26,Shai Gilgeous-Alexander,G,Oklahoma City Thunder,38333050
+2025-26,Michael Porter Jr.,F,Brooklyn Nets,38333050
+2025-26,Brandon Ingram,F,Toronto Raptors,38095238
+2025-26,Tyrese Maxey,G,Philadelphia 76ers,37958760
+2025-26,LaMelo Ball,G,Charlotte Hornets,37958760
+2025-26,De'Aaron Fox,G,San Antonio Spurs,37096620
+2025-26,Bam Adebayo,C,Miami Heat,37096620
+2025-26,Desmond Bane,G,Orlando Magic,36725670
+2025-26,Kyrie Irving,G,Dallas Mavericks,36566002
+2025-26,Jaren Jackson Jr.,F,Utah Jazz,35000000
+2025-26,Jalen Suggs,G,Orlando Magic,35000000
+2025-26,Rudy Gobert,C,Minnesota Timberwolves,35000000
+2025-26,Jalen Brunson,G,New York Knicks,34944001
+2025-26,Alperen Sengun,C,Houston Rockets,33944954
+2025-26,Khris Middleton,F,Dallas Mavericks,33926296
+2025-26,Jalen Green,G,Phoenix Suns,33548499
+2025-26,Immanuel Quickley,G,Toronto Raptors,32500000
+2025-26,Jrue Holiday,G,Portland Trail Blazers,32400000
+2025-26,Jerami Grant,F,Portland Trail Blazers,32000000
+2025-26,Jordan Poole,G,New Orleans Pelicans,31848215
+2025-26,Tyler Herro,G,Miami Heat,31000000
+2025-26,Julius Randle,F,Minnesota Timberwolves,30864198
+2025-26,Dejounte Murray,G,New Orleans Pelicans,30801103
+2025-26,Kristaps Porzingis,C,Golden State Warriors,30731707
+2025-26,CJ McCollum,G,Atlanta Hawks,30666666
+2025-26,Jalen Johnson,F,Atlanta Hawks,30000000
+2025-26,Isaiah Hartenstein,C,Oklahoma City Thunder,28500000
+2025-26,Andrew Wiggins,F,Miami Heat,28223214
+2025-26,Derrick White,G,Boston Celtics,28100001
+2025-26,RJ Barrett,F,Toronto Raptors,27705357
+2025-26,Anfernee Simons,G,Chicago Bulls,27678571
+2025-26,Devin Vassell,G,San Antonio Spurs,27000000
+2025-26,Terry Rozier,G,Miami Heat,26643031
+2025-26,Tobias Harris,F,Detroit Pistons,26634146
+2025-26,John Collins,F,LA Clippers,26580000
+2025-26,Draymond Green,F,Golden State Warriors,25892857
+2025-26,Nic Claxton,C,Brooklyn Nets,25352272
+2025-26,Myles Turner,C,Milwaukee Bucks,25318251
+2025-26,Miles Bridges,F,Charlotte Hornets,25000000
+2025-26,Fred VanVleet,G,Houston Rockets,25000000
+2025-26,Josh Giddey,G,Chicago Bulls,25000000
+2025-26,Trey Murphy III,F,New Orleans Pelicans,25000000
+2025-26,Mikal Bridges,G,New York Knicks,24900000
+2025-26,Jaden McDaniels,F,Minnesota Timberwolves,24858622
+2025-26,DeMar DeRozan,G,Sacramento Kings,24570000
+2025-26,De'Andre Hunter,F,Sacramento Kings,23303571
+2025-26,Aaron Gordon,F,Denver Nuggets,22841455
+2025-26,Jonathan Kuminga,F,Atlanta Hawks,22500000
+2025-26,Dillon Brooks,F,Phoenix Suns,22124110
+2025-26,Kyle Kuzma,F,Milwaukee Bucks,21810605
+2025-26,Kentavious Caldwell-Pope,G,Memphis Grizzlies,21621500
+2025-26,Naz Reid,C,Minnesota Timberwolves,21551724
+2025-26,Nikola Vucevic,C,Boston Celtics,21481481
+2025-26,Cameron Johnson,F,Denver Nuggets,21057065
+2025-26,Norman Powell,G,Miami Heat,20482758
+2025-26,Jarrett Allen,C,Cleveland Cavaliers,20000000
+2025-26,Jakob Poeltl,C,Toronto Raptors,19500000
+2025-26,Josh Hart,G,New York Knicks,19472240
+2025-26,Jusuf Nurkic,C,Utah Jazz,19375000
+2025-26,Collin Sexton,G,Chicago Bulls,19170000
+2025-26,Harrison Barnes,F,San Antonio Spurs,19000000
+2025-26,Malik Monk,G,Sacramento Kings,18797618
+2025-26,Santi Aldama,F,Memphis Grizzlies,18485916
+2025-26,Rui Hachimura,F,Los Angeles Lakers,18259259
+2025-26,Luguentz Dort,G,Oklahoma City Thunder,18222222
+2025-26,Alex Caruso,G,Oklahoma City Thunder,18102000
+2025-26,Andrew Nembhard,G,Indiana Pacers,18102000
+2025-26,Ivica Zubac,C,Indiana Pacers,18102000
+2025-26,Zach Collins,F,Chicago Bulls,18080496
+2025-26,Patrick Williams,F,Chicago Bulls,18000000
+2025-26,Kevin Huerter,G,Detroit Pistons,17991071
+2025-26,Keldon Johnson,F,San Antonio Spurs,17500000
+2025-26,Grayson Allen,G,Phoenix Suns,16875000
+2025-26,Duncan Robinson,F,Detroit Pistons,16834692
+2025-26,Klay Thompson,G,Dallas Mavericks,16666667
+2025-26,Bogdan Bogdanovic,G,LA Clippers,16020000
+2025-26,Max Strus,G,Cleveland Cavaliers,15936452
+2025-26,Terance Mann,G,Brooklyn Nets,15500000
+2025-26,Paolo Banchero,F,Orlando Magic,15334769
+2025-26,Nickeil Alexander-Walker,G,Atlanta Hawks,15161800
+2025-26,Isaiah Stewart,C,Detroit Pistons,15000000
+2025-26,Jonathan Isaac,F,Orlando Magic,15000000
+2025-26,Onyeka Okongwu,F,Atlanta Hawks,15000000
+2025-26,Cooper Flagg,F,Dallas Mavericks,14386320
+2025-26,Daniel Gafford,F,Dallas Mavericks,14386320
+2025-26,Deni Avdija,F,Portland Trail Blazers,14375000
+2025-26,P.J. Washington,F,Dallas Mavericks,14152174
+2025-26,Steven Adams,C,Houston Rockets,14130434
+2025-26,Damian Lillard,G,Portland Trail Blazers,14104000
+2025-26,Caris LeVert,G,Detroit Pistons,14104000
+2025-26,Dennis Schroder,G,Cleveland Cavaliers,14104000
+2025-26,Obi Toppin,F,Indiana Pacers,14000000
+2025-26,Corey Kispert,F,Atlanta Hawks,13975000
+2025-26,Austin Reaves,G,Los Angeles Lakers,13937574
+2025-26,Herbert Jones,F,New Orleans Pelicans,13937574
+2025-26,Chet Holmgren,C,Oklahoma City Thunder,13731368
+2025-26,Josh Green,G,Charlotte Hornets,13666667
+2025-26,Grant Williams,F,Charlotte Hornets,13645500
+2025-26,Bobby Portis,F,Milwaukee Bucks,13580247
+2025-26,Kelly Olynyk,F,San Antonio Spurs,13445122
+2025-26,Victor Wembanyama,F,San Antonio Spurs,13376880
+2025-26,Robert Williams III,C,Portland Trail Blazers,13285713
+2025-26,Richaun Holmes,F,Washington Wizards,13280737
+2025-26,Zaccharie Risacher,F,Atlanta Hawks,13197720
+2025-26,Mitchell Robinson,C,New York Knicks,12954546
+2025-26,Coby White,G,Charlotte Hornets,12888889
+2025-26,Dorian Finney-Smith,F,Houston Rockets,12700000
+2025-26,Brandon Clarke,F,Memphis Grizzlies,12500000
+2025-26,Dylan Harper,G,San Antonio Spurs,12370320
+2025-26,Isaiah Joe,G,Oklahoma City Thunder,12362338
+2025-26,Jabari Smith Jr.,F,Houston Rockets,12350392
+2025-26,Donte DiVincenzo,G,Minnesota Timberwolves,11990000
+2025-26,Brandon Miller,F,Charlotte Hornets,11968800
+2025-26,Alex Sarr,C,Washington Wizards,11808240
+2025-26,Davion Mitchell,G,Miami Heat,11600000
+2025-26,Moses Moody,G,Golden State Warriors,11574074
+2025-26,Jarred Vanderbilt,F,Los Angeles Lakers,11571429
+2025-26,Matisse Thybulle,G,Portland Trail Blazers,11550000
+2025-26,Gabe Vincent,G,Atlanta Hawks,11500000
+2025-26,Keegan Murray,F,Sacramento Kings,11144093
+2025-26,VJ Edgecombe,G,Philadelphia 76ers,11108880
+2025-26,Luke Kornet,C,San Antonio Spurs,11000000
+2025-26,Luke Kennard,G,Los Angeles Lakers,11000000
+2025-26,Maxi Kleber,F,Los Angeles Lakers,11000000
+2025-26,Aaron Nesmith,G,Indiana Pacers,11000000
+2025-26,Isaac Okoro,F,Chicago Bulls,11000000
+2025-26,Wendell Carter Jr.,C,Orlando Magic,10850000
+2025-26,Scoot Henderson,G,Portland Trail Blazers,10748040
+2025-26,Reed Sheppard,G,Houston Rockets,10603560
+2025-26,Jonas Valanciunas,C,Denver Nuggets,10395000
+2025-26,T.J. McConnell,G,Indiana Pacers,10200000
+2025-26,Royce O'Neale,F,Phoenix Suns,10125000
+2025-26,Jaden Ivey,G,Chicago Bulls,10107163
+2025-26,Aaron Wiggins,G,Oklahoma City Thunder,10102802
+2025-26,Sam Hauser,F,Boston Celtics,10044643
+2025-26,Kon Knueppel,G,Charlotte Hornets,10015680
+2025-26,Lonzo Ball,G,Cleveland Cavaliers,10000000
+2025-26,Derrick Jones Jr.,F,LA Clippers,10000000
+2025-26,Amen Thompson,G,Houston Rockets,9690600
+2025-26,Caleb Martin,F,Dallas Mavericks,9594044
+2025-26,Stephon Castle,G,San Antonio Spurs,9560520
+2025-26,Buddy Hield,G,Atlanta Hawks,9219512
+2025-26,Bennedict Mathurin,G,LA Clippers,9187573
+2025-26,Ace Bailey,G,Utah Jazz,9069840
+2025-26,Naji Marshall,F,Dallas Mavericks,9000000
+2025-26,Jalen Smith,F,Chicago Bulls,9000000
+2025-26,Ty Jerome,G,Memphis Grizzlies,8781000
+2025-26,Ausar Thompson,G,Detroit Pistons,8775000
+2025-26,Brook Lopez,C,LA Clippers,8750000
+2025-26,Quentin Grimes,G,Philadelphia 76ers,8741209
+2025-26,Cody Martin,SF,Indiana Pacers,8680000
+2025-26,Ronald Holland II,F,Detroit Pistons,8657280
+2025-26,Sam Merrill,G,Cleveland Cavaliers,8482143
+2025-26,Jaylin Williams,F,Oklahoma City Thunder,8450794
+2025-26,Shaedon Sharpe,G,Portland Trail Blazers,8399983
+2025-26,Kelly Oubre Jr.,G,Philadelphia 76ers,8382150
+2025-26,Goga Bitadze,C,Orlando Magic,8333333
+2025-26,Simone Fontecchio,F,Miami Heat,8307692
+2025-26,Tre Johnson,G,Washington Wizards,8237640
+2025-26,Georges Niang,F,Golden State Warriors,8200000
+2025-26,Zeke Nnaji,F,Denver Nuggets,8177778
+2025-26,Deandre Ayton,C,Los Angeles Lakers,8104000
+2025-26,KJ Martin,F,Minnesota Timberwolves,8025000
+2025-26,Tre Mann,G,Charlotte Hornets,8000000
+2025-26,Tre Jones,G,Chicago Bulls,8000000
+2025-26,Kevon Looney,F,New Orleans Pelicans,8000000
+2025-26,Anthony Black,G,Orlando Magic,7970280
+2025-26,Tidjane Salaun,F,Charlotte Hornets,7863240
+2025-26,Josh Okogie,G,Houston Rockets,7750000
+2025-26,Max Christie,G,Dallas Mavericks,7714286
+2025-26,Dyson Daniels,G,Atlanta Hawks,7707709
+2025-26,Jeremiah Fears,G,New Orleans Pelicans,7520040
+2025-26,Ayo Dosunmu,G,Minnesota Timberwolves,7518519
+2025-26,Bilal Coulibaly,G,Washington Wizards,7275600
+2025-26,Payton Pritchard,G,Boston Celtics,7232143
+2025-26,Donovan Clingan,C,Portland Trail Blazers,7178400
+2025-26,Kenrich Williams,G,Oklahoma City Thunder,7163000
+2025-26,Isaiah Jackson,F,LA Clippers,7000000
+2025-26,Egor Demin,G,Brooklyn Nets,6889200
+2025-26,Clint Capela,C,Houston Rockets,6700000
+2025-26,Ousmane Dieng,F,Milwaukee Bucks,6670882
+2025-26,Jarace Walker,F,Indiana Pacers,6665520
+2025-26,Dean Wade,F,Cleveland Cavaliers,6623456
+2025-26,Jalen Williams,G,Oklahoma City Thunder,6580997
+2025-26,Rob Dillingham,G,Chicago Bulls,6576120
+2025-26,Jalen Duren,C,Detroit Pistons,6483144
+2025-26,Ochai Agbaji,G,Brooklyn Nets,6383525
+2025-26,Collin Murray-Boyles,F,Toronto Raptors,6332520
+2025-26,Mark Williams,C,Phoenix Suns,6276531
+2025-26,Ziaire Williams,F,Brooklyn Nets,6250000
+2025-26,Day'Ron Sharpe,C,Brooklyn Nets,6250000
+2025-26,John Konchar,G,Utah Jazz,6165000
+2025-26,Taylor Hendricks,F,Memphis Grizzlies,6127080
+2025-26,Saddiq Bey,F,New Orleans Pelicans,6118644
+2025-26,Zach Edey,C,Memphis Grizzlies,6045000
+2025-26,Khaman Maluach,C,Phoenix Suns,6016080
+2025-26,Jaden Hardy,G,Washington Wizards,6000000
+2025-26,Jake LaRavia,F,Los Angeles Lakers,6000000
+2025-26,Cason Wallace,G,Oklahoma City Thunder,5820240
+2025-26,Cody Williams,F,Utah Jazz,5742480
+2025-26,Cedric Coward,F,Memphis Grizzlies,5715120
+2025-26,D'Angelo Russell,G,Dallas Mavericks,5685000
+2025-26,Al Horford,C,Golden State Warriors,5685000
+2025-26,Tari Eason,F,Houston Rockets,5675766
+2025-26,Nicolas Batum,F,LA Clippers,5601600
+2025-26,Jett Howard,G,Orlando Magic,5529720
+2025-26,Guerschon Yabusele,F,Chicago Bulls,5500000
+2025-26,Matas Buzelis,F,Chicago Bulls,5455560
+2025-26,Noa Essengue,F,Chicago Bulls,5429520
+2025-26,Kris Dunn,G,LA Clippers,5426000
+2025-26,Dario Saric,F,Sacramento Kings,5426000
+2025-26,Bradley Beal,G,LA Clippers,5354000
+2025-26,Paul Reed,F,Detroit Pistons,5335894
+2025-26,Dereck Lively II,C,Dallas Mavericks,5253360
+2025-26,Nikola Topic,G,Oklahoma City Thunder,5182920
+2025-26,Derik Queen,C,New Orleans Pelicans,5157960
+2025-26,Kevin Porter Jr.,G,Milwaukee Bucks,5134000
+2025-26,Marcus Smart,G,Los Angeles Lakers,5134000
+2025-26,Andre Drummond,C,Philadelphia 76ers,5000000
+2025-26,Moritz Wagner,C,Orlando Magic,5000000
+2025-26,Nick Richards,C,Chicago Bulls,5000000
+2025-26,Gradey Dick,G,Toronto Raptors,4990560
+2025-26,Malaki Branham,F,Washington Wizards,4962033
+2025-26,Devin Carter,G,Sacramento Kings,4923720
+2025-26,Christian Braun,G,Denver Nuggets,4921797
+2025-26,Carter Bryant,F,San Antonio Spurs,4900320
+2025-26,Walker Kessler,C,Utah Jazz,4878938
+2025-26,Jordan Hawkins,G,New Orleans Pelicans,4741320
+2025-26,Blake Wesley,G,Portland Trail Blazers,4726328
+2025-26,Bub Carrington,G,Washington Wizards,4677600
+2025-26,Thomas Sorber,C,Oklahoma City Thunder,4655040
+2025-26,Jose Alvarado,G,New York Knicks,4500000
+2025-26,Nikola Jovic,F,Miami Heat,4445417
+2025-26,Kel'el Ware,C,Miami Heat,4443360
+2025-26,Yang Hansen,C,Portland Trail Blazers,4422360
+2025-26,Peyton Watson,G,Denver Nuggets,4356476
+2025-26,Miles McBride,G,New York Knicks,4333333
+2025-26,Keyonte George,G,Utah Jazz,4278960
+2025-26,Jared McCain,G,Oklahoma City Thunder,4221360
+2025-26,Joan Beringer,F,Minnesota Timberwolves,4201080
+2025-26,Kevin Love,F,Utah Jazz,4150000
+2025-26,Dalton Knecht,F,Los Angeles Lakers,4010160
+2025-26,Ryan Rollins,G,Milwaukee Bucks,4000000
+2025-26,Dwight Powell,F,Dallas Mavericks,4000000
+2025-26,Walter Clayton Jr.,G,Memphis Grizzlies,3991320
+2025-26,Jaime Jaquez Jr.,F,Miami Heat,3861600
+2025-26,Nolan Traore,G,Brooklyn Nets,3811560
+2025-26,Daniss Jenkins,G,Detroit Pistons,3809524
+2025-26,Tristan da Silva,F,Orlando Magic,3809520
+2025-26,Gary Trent Jr.,G,Milwaukee Bucks,3697105
+2025-26,Brandin Podziemski,G,Golden State Warriors,3687960
+2025-26,Svi Mykhailiuk,G,Utah Jazz,3675000
+2025-26,Kasparas Jakucionis,G,Miami Heat,3658800
+2025-26,Ja'Kobe Walter,G,Toronto Raptors,3638160
+2025-26,Gary Harris,G,Milwaukee Bucks,3634153
+2025-26,Cam Whitmore,F,Washington Wizards,3539760
+2025-26,Will Riley,G,Washington Wizards,3512520
+2025-26,Jaylon Tyson,G,Cleveland Cavaliers,3492480
+2025-26,Eric Gordon,G,Philadelphia 76ers,3468960
+2025-26,Jaxson Hayes,C,Los Angeles Lakers,3449324
+2025-26,Dominick Barlow,F,Philadelphia 76ers,3415000
+2025-26,Noah Clowney,F,Brooklyn Nets,3398640
+2025-26,Drake Powell,G,Brooklyn Nets,3372240
+2025-26,Yves Missi,C,New Orleans Pelicans,3353040
+2025-26,Taurean Prince,F,Milwaukee Bucks,3303774
+2025-26,Dariq Whitehead,F,Memphis Grizzlies,3262560
+2025-26,Asa Newell,F,Atlanta Hawks,3237480
+2025-26,DaRon Holmes II,F,Denver Nuggets,3218760
+2025-26,Kris Murray,F,Portland Trail Blazers,3132000
+2025-26,Nique Clifford,G,Sacramento Kings,3108120
+2025-26,AJ Johnson,G,Dallas Mavericks,3090480
+2025-26,De'Anthony Melton,G,Golden State Warriors,3080921
+2025-26,Kyle Filipowski,F,Utah Jazz,3000000
+2025-26,Ajay Mitchell,G,Oklahoma City Thunder,3000000
+2025-26,Julian Champagnie,F,San Antonio Spurs,3000000
+2025-26,Shake Milton,SG,Los Angeles Lakers,3000000
+2025-26,Jase Richardson,G,Orlando Magic,2983320
+2025-26,Kyshawn George,F,Washington Wizards,2966760
+2025-26,Marcus Sasser,G,Detroit Pistons,2886720
+2025-26,Ben Saraf,G,Brooklyn Nets,2884560
+2025-26,Tristan Vukcevic,F,Washington Wizards,2857143
+2025-26,Pacome Dadiet,F,New York Knicks,2847600
+2025-26,Danny Wolf,F,Brooklyn Nets,2801280
+2025-26,Ben Sheppard,G,Indiana Pacers,2790720
+2025-26,Hugo Gonzalez,G,Boston Celtics,2783880
+2025-26,Liam McNeeley,G,Charlotte Hornets,2763960
+2025-26,Dillon Jones,F,New York Knicks,2753280
+2025-26,Yanic Konan Niederhauser,C,LA Clippers,2743800
+2025-26,DaQuan Jeffries,G,Sacramento Kings,2743776
+2025-26,Brice Sensabaugh,F,Utah Jazz,2693760
+2025-26,Julian Strawther,G,Denver Nuggets,2674200
+2025-26,Terrence Shannon Jr.,G,Minnesota Timberwolves,2674080
+2025-26,James Wiseman,C,Indiana Pacers,2667947
+2025-26,Ryan Dunn,F,Phoenix Suns,2657760
+2025-26,Kobe Brown,G,Indiana Pacers,2654880
+2025-26,Isaiah Collier,G,Utah Jazz,2638200
+2025-26,Baylor Scheierman,G,Boston Celtics,2619000
+2025-26,Xavier Tillman,F,Charlotte Hornets,2546675
+2025-26,Anthony Gill,F,Washington Wizards,2546675
+2025-26,Terence Davis,G,Sacramento Kings,2546675
+2025-26,Cam Spencer,G,Memphis Grizzlies,2537989
+2025-26,Sandro Mamukelashvili,F,Toronto Raptors,2461463
+2025-26,Trendon Watford,F,Philadelphia 76ers,2461463
+2025-26,Jericho Sims,C,Milwaukee Bucks,2461463
+2025-26,Luka Garza,C,Boston Celtics,2461463
+2025-26,Josh Minott,F,Brooklyn Nets,2378870
+2025-26,Dru Smith,G,Miami Heat,2378870
+2025-26,Justin Champagnie,F,Washington Wizards,2349578
+2025-26,Vit Krejci,G,Portland Trail Blazers,2349578
+2025-26,Jared Butler,G,Phoenix Suns,2349578
+2025-26,Jordan Goodwin,G,Phoenix Suns,2349578
+2025-26,Keon Johnson,G,Atlanta Hawks,2349578
+2025-26,Jay Huff,C,Indiana Pacers,2349578
+2025-26,Jaden Springer,G,New Orleans Pelicans,2349578
+2025-26,Neemias Queta,C,Boston Celtics,2349578
+2025-26,Vince Williams Jr.,G,Utah Jazz,2301587
+2025-26,AJ Green,G,Milwaukee Bucks,2301587
+2025-26,Keon Ellis,G,Cleveland Cavaliers,2301587
+2025-26,Sion James,G,Charlotte Hornets,2296274
+2025-26,Ryan Kalkbrenner,C,Charlotte Hornets,2296274
+2025-26,Spencer Dinwiddie,PG,Charlotte Hornets,2296274
+2025-26,Garrett Temple,G,Toronto Raptors,2296274
+2025-26,Chris Paul,G,LA Clippers,2296274
+2025-26,Dante Exum,G,Washington Wizards,2296274
+2025-26,Chris Boucher,F,Boston Celtics,2296274
+2025-26,Lindy Waters III,F,San Antonio Spurs,2296274
+2025-26,Jordan McLaughlin,G,San Antonio Spurs,2296274
+2025-26,Bismack Biyombo,C,San Antonio Spurs,2296274
+2025-26,Drew Eubanks,F,Sacramento Kings,2296274
+2025-26,Doug McDermott,F,Sacramento Kings,2296274
+2025-26,Russell Westbrook,G,Sacramento Kings,2296274
+2025-26,Cole Anthony,G,Milwaukee Bucks,2296274
+2025-26,Collin Gillespie,G,Phoenix Suns,2296274
+2025-26,Amir Coffey,G,Phoenix Suns,2296274
+2025-26,Kyle Lowry,G,Philadelphia 76ers,2296274
+2025-26,Landry Shamet,G,New York Knicks,2296274
+2025-26,Jordan Clarkson,G,New York Knicks,2296274
+2025-26,Bones Hyland,G,Minnesota Timberwolves,2296274
+2025-26,Joe Ingles,F,Minnesota Timberwolves,2296274
+2025-26,Thanasis Antetokounmpo,F,Milwaukee Bucks,2296274
+2025-26,Nigel Hayes-Davis,F,Phoenix Suns,2296274
+2025-26,Jae'Sean Tate,F,Houston Rockets,2296274
+2025-26,Jeff Green,F,Houston Rockets,2296274
+2025-26,Gary Payton II,G,Golden State Warriors,2296274
+2025-26,Javonte Green,G,Detroit Pistons,2296274
+2025-26,Bruce Brown,G,Denver Nuggets,2296274
+2025-26,Tim Hardaway Jr.,G,Denver Nuggets,2296274
+2025-26,Marvin Bagley III,F,Dallas Mavericks,2296274
+2025-26,Thomas Bryant,C,Cleveland Cavaliers,2296274
+2025-26,Larry Nance Jr.,F,Cleveland Cavaliers,2296274
+2025-26,Keaton Wallace,G,Atlanta Hawks,2296274
+2025-26,Jock Landale,C,Atlanta Hawks,2296274
+2025-26,Maxwell Lewis,F,London Lions,2271677
+2025-26,Moussa Diabate,F,Charlotte Hornets,2270735
+2025-26,Scotty Pippen Jr.,G,Memphis Grizzlies,2270735
+2025-26,A.J. Lawson,G,Toronto Raptors,2270735
+2025-26,JD Davison,G,Houston Rockets,2270735
+2025-26,Brandon Williams,G,Dallas Mavericks,2270735
+2025-26,DeAndre Jordan,C,New Orleans Pelicans,2269880
+2025-26,GG Jackson,F,Memphis Grizzlies,2221677
+2025-26,Trayce Jackson-Davis,F,Toronto Raptors,2221677
+2025-26,Toumani Camara,F,Portland Trail Blazers,2221677
+2025-26,Ricky Council IV,G,Philadelphia 76ers,2221677
+2025-26,Jalen Wilson,F,Brooklyn Nets,2221677
+2025-26,Hunter Tyson,F,Denver Nuggets,2221677
+2025-26,Julian Phillips,F,Minnesota Timberwolves,2221677
+2025-26,Andre Jackson Jr.,G,Milwaukee Bucks,2221677
+2025-26,Gui Santos,F,Golden State Warriors,2221677
+2025-26,Colby Jones,G,Detroit Pistons,2221677
+2025-26,Jalen Pickett,G,Denver Nuggets,2221677
+2025-26,Craig Porter Jr.,G,Cleveland Cavaliers,2221677
+2025-26,Leonard Miller,F,Chicago Bulls,2221677
+2025-26,Jordan Walsh,G,Boston Celtics,2221677
+2025-26,Mouhamed Gueye,F,Atlanta Hawks,2221677
+2025-26,Duop Reath,C,Portland Trail Blazers,2221677
+2025-26,Colin Castleton,C,Orlando Magic,2191897
+2025-26,Tyler Kolek,G,New York Knicks,2191897
+2025-26,Jaylen Clark,G,Minnesota Timberwolves,2191897
+2025-26,Precious Achiuwa,F,Sacramento Kings,2111516
+2025-26,Justin Edwards,F,Philadelphia 76ers,2048494
+2025-26,N'Faly Dante,C,Atlanta Hawks,2048494
+2025-26,Antonio Reeves,G,Charlotte Hornets,1955377
+2025-26,Jaylen Wells,F,Memphis Grizzlies,1955377
+2025-26,Jonathan Mogbo,F,Toronto Raptors,1955377
+2025-26,Jamal Shead,G,Toronto Raptors,1955377
+2025-26,Jamison Battle,F,Toronto Raptors,1955377
+2025-26,Oso Ighodaro,F,Phoenix Suns,1955377
+2025-26,Adem Bona,C,Philadelphia 76ers,1955377
+2025-26,Ariel Hukporti,C,New York Knicks,1955377
+2025-26,Pelle Larsson,G,Miami Heat,1955377
+2025-26,Keshad Johnson,F,Miami Heat,1955377
+2025-26,Bronny James,G,Los Angeles Lakers,1955377
+2025-26,Drew Timme,F,Los Angeles Lakers,1955377
+2025-26,Cam Christie,G,LA Clippers,1955377
+2025-26,Johnny Furphy,G,Indiana Pacers,1955377
+2025-26,Isaac Jones,C,Detroit Pistons,1955377
+2025-26,Bobi Klintman,F,Detroit Pistons,1955377
+2025-26,Tyler Smith,F,Dallas Mavericks,1955377
+2025-26,Karlo Matkovic,F,New Orleans Pelicans,1955377
+2025-26,Quinten Post,C,Golden State Warriors,1935377
+2025-26,Seth Curry,G,Golden State Warriors,1755198
+2025-26,Micah Potter,C,Indiana Pacers,1527805
+2025-26,Chaz Lanier,G,Detroit Pistons,1372870
+2025-26,Pat Connaughton,G,Charlotte Hornets,1315814
+2025-26,Micah Peavy,G,New Orleans Pelicans,1272970
+2025-26,Maxime Raynaud,C,Sacramento Kings,1272870
+2025-26,Rasheer Fleming,F,Phoenix Suns,1272870
+2025-26,Johni Broome,F,Philadelphia 76ers,1272870
+2025-26,Noah Penda,F,Orlando Magic,1272870
+2025-26,Mohamed Diawara,F,New York Knicks,1272870
+2025-26,Adou Thiero,F,Los Angeles Lakers,1272870
+2025-26,Will Richard,G,Golden State Warriors,1272870
+2025-26,Tyrese Proctor,G,Cleveland Cavaliers,1272870
+2025-26,Kam Jones,G,Indiana Pacers,1272870
+2025-26,Nikola Durisic,F,Atlanta Hawks,1272870
+2025-26,Jamir Watkins,G,Washington Wizards,1131970
+2025-26,Taj Gibson,F,Memphis Grizzlies,960753
+2025-26,Dylan Cardwell,C,Sacramento Kings,871000
+2025-26,Jevon Carter,G,Orlando Magic,871000
+2025-26,Pat Spencer,G,Golden State Warriors,857804
+2025-26,Cam Thomas,G,Milwaukee Bucks,844607
+2025-26,Kobe Bufkin,G,Los Angeles Lakers,831410
+2025-26,Haywood Highsmith,F,Phoenix Suns,827984
+2025-26,Jeremy Sochan,F,New York Knicks,778622
+2025-26,Mike Conley,G,Minnesota Timberwolves,725834
+2025-26,Jabari Walker,F,Philadelphia 76ers,724598
+2025-26,Bryce McGowens,G,New Orleans Pelicans,724598
+2025-26,Nae'Qwan Tomlin,F,Cleveland Cavaliers,718150
+2025-26,Cameron Payne,PG,Philadelphia 76ers,712637
+2025-26,Jordan Miller,G,LA Clippers,712637
+2025-26,Caleb Houstan,F,Atlanta Hawks,699440
+2025-26,Sidy Cissoko,G,Portland Trail Blazers,688243
+2025-26,Spencer Jones,F,Denver Nuggets,623967
+2025-26,Quenton Jackson,G,Indiana Pacers,601553
+2025-26,Mason Plumlee,C,San Antonio Spurs,593864
+2025-26,Jamaree Bouyea,G,Phoenix Suns,574210
+2025-26,Kyle Anderson,F,Minnesota Timberwolves,567470
+2025-26,Olivier-Maxence Prosper,F,Memphis Grizzlies,527879
+2025-26,Tyus Jones,G,Denver Nuggets,514682
+2025-26,Amari Williams,F,Boston Celtics,490128
+2025-26,Myron Gardner,F,Miami Heat,395029
+2025-26,Ryan Nembhard,G,Dallas Mavericks,321875
