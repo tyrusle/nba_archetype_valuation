@@ -9,9 +9,9 @@ A data-driven framework that groups NBA players into six tactical archetypes usi
 
 ## Key Findings (2025–26 Season)
 * **Rookie-Scale Stars Drive Peak Surplus:** High-usage creators and two-way wings on rookie-scale contracts generate the highest positive surplus value (`SURPLUS_CAP_PCT`), delivering All-Star production at under 10% of the salary cap.
-  * **Top Bargain Contracts:** *[Player 1 (+X.X%)]*, *[Player 2 (+X.X%)]*, *[Player 3 (+X.X%)]*
+  * **Top Bargain Contracts:** *Victor Wembanyama (+17.85%)*, *Keyonte George (+16.40%)*, *Jalen Duren (+14.51%)*
 * **Veteran Max Deals Carry the Steepest Overpay Risk:** Aging max-contract players with declining minutes or efficiency show the largest negative surplus gaps relative to archetype peers.
-  * **Least Cap-Efficient Contracts:** *[Player 1 (-X.X%)]*, *[Player 2 (-X.X%)]*, *[Player 3 (-X.X%)]*
+  * **Least Cap-Efficient Contracts:** *Khris Middleton (-17.27%)*, *Zach LaVine (-16.74%)*, *Paul George (-16.65%)*
 * **Positionless Clustering Separates True Playmakers:** K-Means cleanly distinguished *Playmaking Hub Bigs* (e.g., Nikola Jokić, Alperen Sengun) from traditional *Rim-Running Bigs* (e.g., Rudy Gobert, Ivica Zubac) based on `AST%`, `USG%`, and `3PA/36` rather than height or listed position.
 
 ## Project Structure
