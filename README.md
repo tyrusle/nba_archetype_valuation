@@ -2,7 +2,7 @@
 
 A data-driven framework that groups NBA players into six tactical archetypes using unsupervised clustering and evaluates player contracts by comparing on-court output against percentage of the salary cap (`CAP_PCT`) across five seasons (`2021-22` through `2025-26`).
 
-👉 **[Launch the Live Interactive Player Search & Valuation Dashboard](https://github.io)**
+**[👉 Launch the Live Interactive Player Search & Valuation Dashboard](https://github.io)**
 
 [![Interactive NBA Archetype & Salary Valuation Dashboard](archetype_chart.png)](https://github.io)
 *(Click the chart or link above to launch the live interactive dashboard—search for any 2025–26 player, filter archetypes, and inspect contract surplus values.)*
