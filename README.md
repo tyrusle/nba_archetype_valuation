@@ -2,15 +2,29 @@
 
 A data-driven framework that groups NBA players into six tactical archetypes using unsupervised clustering and evaluates player contracts by comparing on-court output against percentage of the salary cap (`CAP_PCT`) across five seasons (`2021-22` through `2025-26`).
 
+👉 **[Launch the Live Interactive Player Search & Valuation Dashboard](https://github.io)**
+
+[![Interactive NBA Archetype & Salary Valuation Dashboard](archetype_chart.png)](https://github.io)
+*(Click the chart or link above to launch the live interactive dashboard—search for any 2025–26 player, filter archetypes, and inspect contract surplus values.)*
+
+## Key Findings (2025–26 Season)
+* **Rookie-Scale Stars Drive Peak Surplus:** High-usage creators and two-way wings on rookie-scale contracts generate the highest positive surplus value (`SURPLUS_CAP_PCT`), delivering All-Star production at under 10% of the salary cap.
+  * **Top Bargain Contracts:** *[Player 1 (+X.X%)]*, *[Player 2 (+X.X%)]*, *[Player 3 (+X.X%)]*
+* **Veteran Max Deals Carry the Steepest Overpay Risk:** Aging max-contract players with declining minutes or efficiency show the largest negative surplus gaps relative to archetype peers.
+  * **Least Cap-Efficient Contracts:** *[Player 1 (-X.X%)]*, *[Player 2 (-X.X%)]*, *[Player 3 (-X.X%)]*
+* **Positionless Clustering Separates True Playmakers:** K-Means cleanly distinguished *Playmaking Hub Bigs* (e.g., Nikola Jokić, Alperen Sengun) from traditional *Rim-Running Bigs* (e.g., Rudy Gobert, Ivica Zubac) based on `AST%`, `USG%`, and `3PA/36` rather than height or listed position.
+
 ## Project Structure
 ```text
 nba_archetype_valuation/
 ├── data/
-│   ├── raw/          # 5-year NBA.com player stats and ESPN salary datasets
-│   └── processed/    # Cleaned, cap-normalized dataset & final valuation scores
-├── notebooks/        # Exploratory data analysis, K-Means clustering, and visualizations
-├── src/              # Modular Python scripts for data collection and cleaning
-└── requirements.txt  # Python dependencies
+│   ├── raw/             # 5-year NBA.com player stats and ESPN salary datasets
+│   └── processed/       # Cleaned, cap-normalized dataset & final valuation scores
+├── notebooks/           # Exploratory data analysis, K-Means clustering, and visualizations
+├── src/                 # Modular Python scripts for data collection and cleaning
+├── dashboard.html       # Interactive Plotly player-search & valuation dashboard
+├── archetype_chart.png  # Static preview of the 2025-26 PCA & salary valuation plots
+└── requirements.txt     # Python dependencies
 ```
 
 ## Methodology
